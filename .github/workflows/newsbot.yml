@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 줄 서 있던 실행도 앞 실행이 커밋한 최신 기록을 받는다 (요청 시점 커밋 아님)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
