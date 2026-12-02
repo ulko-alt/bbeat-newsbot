@@ -132,6 +132,14 @@ class EndToEndTest(unittest.TestCase):
     def test_seed_then_normal_posts_nothing(self):
         # 상태 파일이 없는 상태에서 시드
         self.assertFalse(self.state_path.exists())
+
+    def test_test_mode_without_articles_still_checks_connection(self):
+        rec = Recorder()
+        argv = ["--mode", "test", "--state", str(self.state_path), "--config", str(self.cfg_path)]
+        self.assertEqual(main(argv, env=ENV, fetch=lambda g, q: [], send=rec, now=NOW), 0)
+        self.assertEqual(len(rec.sent), 1)
+        self.assertTrue(rec.sent[0][0].startswith("[시험] #news 연결 확인"))
+        self.assertFalse(self.state_path.exists())
         rec = Recorder()
         self.assertEqual(self._run("seed", NOW, rec), 0)
         self.assertEqual(rec.sent, [])
@@ -157,10 +165,6 @@ class EndToEndTest(unittest.TestCase):
         self.assertTrue(digest.startswith("[시험] *"))
         self.assertFalse(unfurl2)
         self.assertFalse(self.state_path.exists())
-
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 class GroupUpgradeTest(unittest.TestCase):
@@ -276,3 +280,7 @@ class InstantGroupOrderTest(unittest.TestCase):
         self._main({("core", "배터리 리스"): big, ("competitor", "배터와이"): [comp]}, rec)
         self.assertEqual(len(rec.sent), 1, rec.sent)
         self.assertIn("*[경쟁사]*", rec.sent[0][0])
+
+
+if __name__ == "__main__":
+    unittest.main()

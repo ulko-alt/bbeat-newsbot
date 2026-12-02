@@ -303,7 +303,9 @@ def run_test(
     res = ingest(empty_state(), cfg, now, fetch, log)
     stories = res.new_stories
     if not stories:
-        print("시험: 수집된 소식이 없어 아무것도 보내지 않았습니다")
+        # 기사가 없어도 웹후크 연결은 확인할 수 있게 한 줄은 보낸다
+        send(TEST_PREFIX + "#news 연결 확인. 지금은 가져온 기사가 없어 기사 없이 보냅니다.", False)
+        print("시험: 수집된 소식이 없어 연결 확인 메시지만 보냈습니다")
         return
     pool = [st for st in stories if groups[st["group"]].mode == "instant"] or stories
     best = max(pool, key=rank_key)
