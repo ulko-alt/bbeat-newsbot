@@ -182,6 +182,7 @@ class CycleReport:
     stats: dict[str, dict[str, int]] = field(default_factory=dict)
     sent: list[tuple[str, bool]] = field(default_factory=list)  # (텍스트, unfurl)
     overflow: list[str] = field(default_factory=list)  # 즉시 발송 한도를 넘어 대기열로 간 제목
+    new_stories: list[dict] = field(default_factory=list)
     digest_slot: Optional[datetime] = None
     digest_queue_size: int = 0
 
@@ -202,6 +203,7 @@ def run_cycle(
     prune_state(state, now, s.retention_days)
     res = ingest(state, cfg, now, fetch, log)
     report.stats = res.stats
+    report.new_stories = res.new_stories
 
     instants: list[dict] = []
     for st in res.new_stories:
@@ -313,6 +315,14 @@ def _print_dry_run(cfg: Config, report: CycleReport, now: datetime) -> None:
     for g in cfg.groups:
         v = report.stats.get(g.id, {})
         print(f"  {g.name} [{g.mode}]: {v.get('fetched', 0)} / {v.get('kept', 0)} / {v.get('new', 0)}")
+    big = sorted(report.new_stories, key=lambda st: len(st["titles_norm"]), reverse=True)[:5]
+    big = [st for st in big if len(st["titles_norm"]) > 1]
+    if big:
+        print("크게 묶인 소식 (구성 제목, 정리한 꼴, 최대 10개)")
+        for st in big:
+            print(f"  [{st['group']}] {st['title']} · 언론사 {len(st['outlets'])}곳")
+            for t in st["titles_norm"]:
+                print(f"      - {t}")
     instant_texts = [t for t, unfurl in report.sent if unfurl]
     print(f"즉시 발송 예정 {len(instant_texts)}건")
     for text in instant_texts:

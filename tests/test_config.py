@@ -11,10 +11,11 @@ class ConfigTest(unittest.TestCase):
         cfg = load_config(ROOT / "keywords.toml")
         self.assertEqual(cfg.settings.digest_times, ("08:30", "17:30"))
         self.assertEqual(cfg.settings.instant_max_per_run, 8)
-        self.assertEqual([g.id for g in cfg.groups], ["core", "competitor", "market", "policy", "safety"])
+        self.assertEqual([g.id for g in cfg.groups], ["competitor", "core", "market", "policy", "safety"])
         self.assertEqual(cfg.groups[0].mode, "instant")
         self.assertEqual(cfg.groups[2].mode, "digest")
-        self.assertEqual(cfg.groups[0].require_any["BaaS"], ("배터리",))
+        self.assertEqual(cfg.groups[1].require_any["BaaS"], ("배터리",))
+        self.assertEqual(cfg.groups[0].require_any["피트인"], ("전기차", "배터리", "충전", "중고차"))
 
     def test_bad_mode_rejected(self):
         import tempfile
