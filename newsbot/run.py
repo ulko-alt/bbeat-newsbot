@@ -102,16 +102,32 @@ class IngestResult:
     stats: dict[str, dict[str, int]]
 
 
-def _merge_into(story: dict, art: Article, norm: str) -> None:
+def _use_article(story: dict, art: Article) -> None:
+    story["title"] = art.title
+    story["url"] = art.url
+    story["press"] = art.press
+    story["source"] = art.source
+
+
+def _merge_into(story: dict, art: Article, norm: str, priority: dict[str, int]) -> bool:
+    """기사를 기존 소식에 붙인다. 소식이 더 위 그룹으로 올라갔으면 True."""
     if art.press and art.press not in story["outlets"]:
         story["outlets"].append(art.press)
     if norm not in story["titles_norm"] and len(story["titles_norm"]) < TITLES_CAP:
         story["titles_norm"].append(norm)
+    if story["status"] not in ("new", "queued"):
+        return False  # 이미 보냈거나 seed 한 소식은 그대로 둔다
+    # 더 위 그룹(설정 파일에서 먼저 나온 그룹) 기사가 붙으면 소식을 그 그룹으로 올린다.
+    # 예: 「전기차 배터리」(묶음)로 먼저 잡힌 정부 발표에 「배터리 리스」(즉시) 기사가 붙는 경우
+    if priority.get(art.group_id, 99) < priority.get(story["group"], 99):
+        story["group"] = art.group_id
+        if not (story["source"] == "naver" and art.source == "google"):
+            _use_article(story, art)  # 제목과 링크는 늘 같은 기사에서 가져온다
+        return True
     # 아직 안 보낸 소식이면 구글 주소 대신 네이버 주소를 쓴다
-    if story["status"] in ("new", "queued") and story["source"] == "google" and art.source == "naver":
-        story["url"] = art.url
-        story["press"] = art.press
-        story["source"] = "naver"
+    if story["source"] == "google" and art.source == "naver":
+        _use_article(story, art)
+    return False
 
 
 def ingest(
@@ -146,6 +162,7 @@ def ingest(
     now_iso = now.isoformat()
     window_start = now - timedelta(hours=s.cluster_window_hours)
     rule = cfg.event_rule()
+    priority = {g.id: i for i, g in enumerate(cfg.groups)}
     for art in sorted(by_url.values(), key=lambda x: x.published):
         uid = url_id(art.url)
         if uid in seen:
@@ -155,7 +172,11 @@ def ingest(
         recent = [st for st in state["stories"] if parse_dt(st["first_seen"]) >= window_start]
         hit = find_similar(norm, recent, s.cluster_threshold, rule)
         if hit is not None:
-            _merge_into(hit, art, norm)
+            if _merge_into(hit, art, norm, priority) and hit["status"] == "queued":
+                # 이전 실행에서 대기열에 있던 소식이 즉시 그룹으로 올라갔으면 이번에 다시 판정한다
+                hit["status"] = "new"
+                if hit not in new_stories:
+                    new_stories.append(hit)
             continue
         story = {
             "id": uid,

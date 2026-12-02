@@ -161,3 +161,69 @@ class EndToEndTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GroupUpgradeTest(unittest.TestCase):
+    """묶음 그룹으로 먼저 잡힌 소식에 즉시 그룹 기사가 붙으면 즉시 게시로 올라간다."""
+
+    EARLY = Article(
+        title="전기차 핵심부품 생산세액공제…배터리 업계 우대",
+        description="",
+        url="https://m.example/early",
+        press="이데일리",
+        published=NOW - timedelta(minutes=50),
+        source="naver",
+    )
+    LATE = Article(
+        title="전기차 핵심부품 생산세액공제…배터리 리스제 도입",
+        description="",
+        url="https://c.example/late",
+        press="한겨레",
+        published=NOW - timedelta(minutes=5),
+        source="naver",
+    )
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.state_path = Path(self._tmp.name) / "seen.json"
+        state = empty_state()
+        # 이번 시각의 정기 발송은 이미 보낸 것으로 둔다 (즉시 게시만 본다)
+        state["digest_sent"] = ["2026-12-02T08:30"]
+        write_state(self.state_path, state)
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def _main(self, data, now, rec):
+        return main(
+            ["--mode", "normal", "--state", str(self.state_path), "--config", str(ROOT / "keywords.toml")],
+            env=ENV,
+            fetch=lambda g, q: list(data.get((g.id, q), [])),
+            send=rec,
+            now=now,
+        )
+
+    def test_same_run_upgrade_posts_instantly_with_core_headline(self):
+        data = {("market", "전기차 배터리"): [self.EARLY], ("core", "배터리 리스"): [self.LATE]}
+        rec = Recorder()
+        self.assertEqual(self._main(data, NOW, rec), 0)
+        self.assertEqual(len(rec.sent), 1, rec.sent)
+        text, unfurl = rec.sent[0]
+        self.assertTrue(unfurl)
+        self.assertIn("*[사업 직결]*", text)
+        self.assertIn("배터리 리스제 도입", text)
+        self.assertIn("같은 소식 2곳", text)
+        state = json.loads(self.state_path.read_text(encoding="utf-8"))
+        self.assertEqual([s["status"] for s in state["stories"]], ["posted"])
+        self.assertEqual(state["stories"][0]["group"], "core")
+
+    def test_queued_story_from_earlier_run_is_upgraded_and_posted(self):
+        rec = Recorder()
+        self._main({("market", "전기차 배터리"): [self.EARLY]}, NOW, rec)
+        self.assertEqual(rec.sent, [])  # 묶음 대기열로만 간다
+        later = NOW + timedelta(minutes=30)
+        late = Article(**{**self.LATE.__dict__, "published": later - timedelta(minutes=2)})
+        rec2 = Recorder()
+        self._main({("core", "배터리 리스"): [late]}, later, rec2)
+        self.assertEqual(len(rec2.sent), 1, rec2.sent)
+        self.assertIn("*[사업 직결]*", rec2.sent[0][0])
