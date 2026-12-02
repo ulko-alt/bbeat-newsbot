@@ -109,17 +109,18 @@ def _use_article(story: dict, art: Article) -> None:
     story["source"] = art.source
 
 
-def _merge_into(story: dict, art: Article, norm: str, priority: dict[str, int]) -> bool:
-    """기사를 기존 소식에 붙인다. 소식이 더 위 그룹으로 올라갔으면 True."""
+def _merge_into(story: dict, art: Article, norm: str, modes: dict[str, str]) -> bool:
+    """기사를 기존 소식에 붙인다. 소식이 묶음 그룹에서 즉시 그룹으로 올라갔으면 True."""
     if art.press and art.press not in story["outlets"]:
         story["outlets"].append(art.press)
     if norm not in story["titles_norm"] and len(story["titles_norm"]) < TITLES_CAP:
         story["titles_norm"].append(norm)
     if story["status"] not in ("new", "queued"):
         return False  # 이미 보냈거나 seed 한 소식은 그대로 둔다
-    # 더 위 그룹(설정 파일에서 먼저 나온 그룹) 기사가 붙으면 소식을 그 그룹으로 올린다.
-    # 예: 「전기차 배터리」(묶음)로 먼저 잡힌 정부 발표에 「배터리 리스」(즉시) 기사가 붙는 경우
-    if priority.get(art.group_id, 99) < priority.get(story["group"], 99):
+    # 묶음 그룹 소식에 즉시 그룹 기사가 붙으면 소식을 그 즉시 그룹으로 올린다.
+    # 예: 「전기차 배터리」(묶음)로 먼저 잡힌 정부 발표에 「배터리 리스」(즉시) 기사가 붙는 경우.
+    # 즉시 그룹끼리는 바꾸지 않는다 (정부 발표에 현대차 언급 기사가 붙어도 경쟁사로 바뀌지 않게).
+    if modes.get(story["group"]) == "digest" and modes.get(art.group_id) == "instant":
         story["group"] = art.group_id
         if not (story["source"] == "naver" and art.source == "google"):
             _use_article(story, art)  # 제목과 링크는 늘 같은 기사에서 가져온다
@@ -162,7 +163,7 @@ def ingest(
     now_iso = now.isoformat()
     window_start = now - timedelta(hours=s.cluster_window_hours)
     rule = cfg.event_rule()
-    priority = {g.id: i for i, g in enumerate(cfg.groups)}
+    modes = {g.id: g.mode for g in cfg.groups}
     for art in sorted(by_url.values(), key=lambda x: x.published):
         uid = url_id(art.url)
         if uid in seen:
@@ -172,7 +173,7 @@ def ingest(
         recent = [st for st in state["stories"] if parse_dt(st["first_seen"]) >= window_start]
         hit = find_similar(norm, recent, s.cluster_threshold, rule)
         if hit is not None:
-            if _merge_into(hit, art, norm, priority) and hit["status"] == "queued":
+            if _merge_into(hit, art, norm, modes) and hit["status"] == "queued":
                 # 이전 실행에서 대기열에 있던 소식이 즉시 그룹으로 올라갔으면 이번에 다시 판정한다
                 hit["status"] = "new"
                 if hit not in new_stories:
@@ -232,7 +233,9 @@ def run_cycle(
             instants.append(st)
         else:
             st["status"] = "queued"
-    instants.sort(key=rank_key, reverse=True)
+    # 설정 파일에서 먼저 나온 그룹(경쟁사)부터, 그다음 보도한 곳이 많은 순
+    order = {g.id: i for i, g in enumerate(cfg.groups)}
+    instants.sort(key=lambda st: (-order[st["group"]], *rank_key(st)), reverse=True)
     to_post = instants[: s.instant_max_per_run]
     overflow = instants[s.instant_max_per_run :]
     for st in overflow:

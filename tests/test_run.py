@@ -227,3 +227,51 @@ class GroupUpgradeTest(unittest.TestCase):
         self._main({("core", "배터리 리스"): [late]}, later, rec2)
         self.assertEqual(len(rec2.sent), 1, rec2.sent)
         self.assertIn("*[사업 직결]*", rec2.sent[0][0])
+
+
+class InstantGroupOrderTest(unittest.TestCase):
+    """즉시 그룹끼리는 표시를 바꾸지 않고, 경쟁사 소식은 한도 안에서 먼저 나간다."""
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        base = Path(self._tmp.name)
+        self.state_path = base / "seen.json"
+        self.cfg_path = base / "keywords.toml"
+        self.cfg_path.write_text(
+            KEYWORDS.replace("instant_max_per_run = 8", "instant_max_per_run = 1"), encoding="utf-8"
+        )
+        state = empty_state()
+        state["digest_sent"] = ["2026-12-02T08:30"]
+        write_state(self.state_path, state)
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def _main(self, data, rec):
+        return main(
+            ["--mode", "normal", "--state", str(self.state_path), "--config", str(self.cfg_path)],
+            env=ENV,
+            fetch=lambda g, q: list(data.get((g.id, q), [])),
+            send=rec,
+            now=NOW,
+        )
+
+    def test_competitor_mention_does_not_relabel_core_story(self):
+        core = art("전기차 핵심부품 생산세액공제…배터리 리스제 도입", "한겨레", 30, "https://c.example/1")
+        comp = art("전기차 핵심부품 생산세액공제…배터리 리스제 도입에 현대차 숨통", "리드경제", 5, "https://h.example/2")
+        rec = Recorder()
+        self._main({("core", "배터리 리스"): [core], ("competitor", "현대차 배터리 리스"): [comp]}, rec)
+        self.assertEqual(len(rec.sent), 1, rec.sent)
+        self.assertIn("*[사업 직결]*", rec.sent[0][0])
+        self.assertIn("같은 소식 2곳", rec.sent[0][0])
+
+    def test_competitor_story_goes_first_under_cap(self):
+        big = [
+            art("정부 배터리 리스제 도입 발표", p, i, f"https://c.example/{i}")
+            for i, p in enumerate(["한겨레", "KBS", "뉴시스"], start=1)
+        ]
+        comp = art("SK온 배터리 진단 스타트업 배터와이에 투자", "전자신문", 40, "https://e.example/9")
+        rec = Recorder()
+        self._main({("core", "배터리 리스"): big, ("competitor", "배터와이"): [comp]}, rec)
+        self.assertEqual(len(rec.sent), 1, rec.sent)
+        self.assertIn("*[경쟁사]*", rec.sent[0][0])
