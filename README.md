@@ -55,9 +55,13 @@ gh workflow run newsbot.yml -f mode=dry-run
 
 ## 끄는 법
 
+예약 실행은 저장소 변수 `NEWSBOT_ENABLED` 가 `true` 일 때만 돈다. 잠시 끄려면 값을 바꾼다. 수동 실행은 이 값과 상관없이 된다.
+
 ```
-gh workflow disable newsbot.yml
+gh variable set NEWSBOT_ENABLED --body false
 ```
+
+워크플로를 통째로 끄려면 `gh workflow disable newsbot.yml` 을 쓴다.
 
 다시 켜려면 `gh workflow enable newsbot.yml` 을 실행한다.
 

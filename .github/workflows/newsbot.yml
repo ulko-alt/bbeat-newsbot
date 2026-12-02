@@ -17,6 +17,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   run:
+    # 예약 실행은 저장소 변수 NEWSBOT_ENABLED=true 일 때만 돈다 (잠시 끄기: gh variable set NEWSBOT_ENABLED --body false)
+    if: github.event_name == 'workflow_dispatch' || vars.NEWSBOT_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
