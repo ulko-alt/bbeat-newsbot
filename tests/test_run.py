@@ -213,6 +213,7 @@ class GroupUpgradeTest(unittest.TestCase):
         self.assertIn("*[사업 직결]*", text)
         self.assertIn("배터리 리스제 도입", text)
         self.assertIn("같은 소식 2곳", text)
+        self.assertIn("한겨레 · 08:26", text)  # 시각도 바뀐 대표 기사의 것
         state = json.loads(self.state_path.read_text(encoding="utf-8"))
         self.assertEqual([s["status"] for s in state["stories"]], ["posted"])
         self.assertEqual(state["stories"][0]["group"], "core")

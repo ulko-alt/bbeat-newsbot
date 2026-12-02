@@ -107,6 +107,7 @@ def _use_article(story: dict, art: Article) -> None:
     story["url"] = art.url
     story["press"] = art.press
     story["source"] = art.source
+    story["published"] = art.published.isoformat()
 
 
 def _merge_into(story: dict, art: Article, norm: str, modes: dict[str, str]) -> bool:
