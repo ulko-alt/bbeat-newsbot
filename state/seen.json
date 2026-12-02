@@ -1,7 +1,847 @@
 {
- "digest_sent": [],
- "saved_at": null,
- "seen_urls": {},
- "stories": [],
+ "digest_sent": [
+  "2026-12-02T08:30"
+ ],
+ "saved_at": "2026-12-02T08:21:37.798970+00:00",
+ "seen_urls": {
+  "020f8e5d071c3e63a95459aa23b694d21b648da3": "2026-12-02T08:21:37.798970+00:00",
+  "02d98633b0688e43e868aa2895a4af638404ec02": "2026-12-02T08:21:37.798970+00:00",
+  "04a427a8765a68d844159acd26a6ec6cbe9bd7da": "2026-12-02T08:21:37.798970+00:00",
+  "062fc153b20c4aebbf8e8416603edb07bb1b31d1": "2026-12-02T08:21:37.798970+00:00",
+  "06bcad80a7bfa26727cc282acedfbc6066670b12": "2026-12-02T08:21:37.798970+00:00",
+  "070558bd190b91d95842dedefe10654bf2a9dc7b": "2026-12-02T08:21:37.798970+00:00",
+  "07653c05bf2af9204e2c06b812f8f0678283e20b": "2026-12-02T08:21:37.798970+00:00",
+  "0832fa419ff53d918784df84b65318faeacfa47d": "2026-12-02T08:21:37.798970+00:00",
+  "13cca02d4e98b8a805a0bb61cc1813a9d792fabc": "2026-12-02T08:21:37.798970+00:00",
+  "14225756228a46e9c24d2b54ec2507258b1962b2": "2026-12-02T08:21:37.798970+00:00",
+  "1530393ab97daa4f51c70db84777e362568cc0aa": "2026-12-02T08:21:37.798970+00:00",
+  "18e1db0c5e83953bb2e7626f8973a6b2801da24c": "2026-12-02T08:21:37.798970+00:00",
+  "1a5900d89068e2e6a29aa7769b98a6357fb5a0f1": "2026-12-02T08:21:37.798970+00:00",
+  "1aae5d86fd7bc3886e7fe7bdfeaad5782cb9d30e": "2026-12-02T08:21:37.798970+00:00",
+  "1bcbfb203db0c936bdd8363b2e45fd4e94f8180b": "2026-12-02T08:21:37.798970+00:00",
+  "1cbf6875b380148501d6fcbf97547db067f30799": "2026-12-02T08:21:37.798970+00:00",
+  "1d551eedcf140cbbf08fae265601998ab7f18c72": "2026-12-02T08:21:37.798970+00:00",
+  "208d5ab819bafe0ca7c2a55ed2549bc278d19c4a": "2026-12-02T08:21:37.798970+00:00",
+  "2311d946e33b6e1c9f1870a4e8a5409be719adb8": "2026-12-02T08:21:37.798970+00:00",
+  "239c7a437d6a76062fe1acfe0878de4325ad49e0": "2026-12-02T08:21:37.798970+00:00",
+  "2488c93935ca5149343650ed4894007cd9556d15": "2026-12-02T08:21:37.798970+00:00",
+  "29290bfa3f958c09669d344f43ceb81d71bb9a76": "2026-12-02T08:21:37.798970+00:00",
+  "296070bc8dfc3ee6fd73b5d96f560f247bd49511": "2026-12-02T08:21:37.798970+00:00",
+  "30908cf9013dcf6b816baf08d295220249cddaf6": "2026-12-02T08:21:37.798970+00:00",
+  "325e4fc54eb7edf352d51e3c6364300c73f62962": "2026-12-02T08:21:37.798970+00:00",
+  "3549f00abbe9abe3f47075ed30c013bcf004722a": "2026-12-02T08:21:37.798970+00:00",
+  "38f882e7cdbd947209efc4b02b4648ed253b1242": "2026-12-02T08:21:37.798970+00:00",
+  "3921e12ea7e2e896b1a8af2773dba847d5fa06cf": "2026-12-02T08:21:37.798970+00:00",
+  "3c4d752d24d9a68fdfa12cc4dfd8e1c22eb5663c": "2026-12-02T08:21:37.798970+00:00",
+  "3c7fc81e6125062a3d0908dbc70cdf3ae1fbec98": "2026-12-02T08:21:37.798970+00:00",
+  "3dd8f01f3e7ec00398a4d09956e041eee94468d8": "2026-12-02T08:21:37.798970+00:00",
+  "3e7a9a249401fd3d3cb62b64a94f1d3c99555527": "2026-12-02T08:21:37.798970+00:00",
+  "3e7e2c63e1ebcb2f668d207ba8dde3a54dae443e": "2026-12-02T08:21:37.798970+00:00",
+  "3ec8646acd337512a395d86743ae22e4961d4129": "2026-12-02T08:21:37.798970+00:00",
+  "3efb1b45adbf10cc3a9cb37cabeadf7ea010d112": "2026-12-02T08:21:37.798970+00:00",
+  "3f8a1b95dc45a80e8cad5c2d3d98fc295cee0f2c": "2026-12-02T08:21:37.798970+00:00",
+  "4324d6526c04fc00942ebdaf064ef489bb0872ff": "2026-12-02T08:21:37.798970+00:00",
+  "45b1af5e11b0cb5dec73fe8be79fe5dce459b425": "2026-12-02T08:21:37.798970+00:00",
+  "4864cc86e14b986411e129117bd3b80a1720565d": "2026-12-02T08:21:37.798970+00:00",
+  "4915480b6d9bbda24ffd7614c368aa4cb52f0436": "2026-12-02T08:21:37.798970+00:00",
+  "51d4109b7c6cf3972e9abded6ec3eab298adeda0": "2026-12-02T08:21:37.798970+00:00",
+  "5220ca996ba70fae8a045e0574ea537af190c695": "2026-12-02T08:21:37.798970+00:00",
+  "56613281e5592b8bdeacaec3d13090131d46fb04": "2026-12-02T08:21:37.798970+00:00",
+  "59faf5fe7a0776d489fa0cb2ed57d47aad5760a3": "2026-12-02T08:21:37.798970+00:00",
+  "5b3ff4e79b8c6359b60e852f6a187118528f75a5": "2026-12-02T08:21:37.798970+00:00",
+  "5c3e22df2bf7301a7943ddd0c07662aae806b8aa": "2026-12-02T08:21:37.798970+00:00",
+  "5c62cacc91c9c735bf2aad23172823a39f4e327b": "2026-12-02T08:21:37.798970+00:00",
+  "5ce62fc45813dcb8d54ffff677d4c7b452b2c48c": "2026-12-02T08:21:37.798970+00:00",
+  "5fdc8bd00370ad07d69eaf8deb7aa4da2121cbe6": "2026-12-02T08:21:37.798970+00:00",
+  "6016fb33d9812e8b58bf13d3d7a208c1a4975227": "2026-12-02T08:21:37.798970+00:00",
+  "61a6053e0c58c4530d54f6b05e77c728b345b039": "2026-12-02T08:21:37.798970+00:00",
+  "6299781ac36ba763a84247932594839bd1931f19": "2026-12-02T08:21:37.798970+00:00",
+  "63befc597dbfcfecc5efd64ca48681c852da0da6": "2026-12-02T08:21:37.798970+00:00",
+  "6421518baf4774e4fdc2e2274f48f1f5c563d87c": "2026-12-02T08:21:37.798970+00:00",
+  "675872d0f4d810c337761f29e123e156a2f188f2": "2026-12-02T08:21:37.798970+00:00",
+  "68b8c5eb7ffee40bc9c52aa8b39c71519f3c5be8": "2026-12-02T08:21:37.798970+00:00",
+  "6d14fe323e0ec6010fd5b262a8f4efb4f710bd43": "2026-12-02T08:21:37.798970+00:00",
+  "7020ac5a5b16d072b790e00f0356d38c52faa7b0": "2026-12-02T08:21:37.798970+00:00",
+  "70c4016bd6cd147ef147374bd8f7fa8bf33b9595": "2026-12-02T08:21:37.798970+00:00",
+  "7394bc0d38e40738c2c27a926ceadde9a253cca2": "2026-12-02T08:21:37.798970+00:00",
+  "73ba469020f4ef3af312db11c8dd4ba7c9b6b359": "2026-12-02T08:21:37.798970+00:00",
+  "7551d748b482cb1330b00f2cb7f784959f1a7076": "2026-12-02T08:21:37.798970+00:00",
+  "76f6dc12a6ddd65a7772ae8857cdc728df432c3c": "2026-12-02T08:21:37.798970+00:00",
+  "7908a899aec3ff5d53aae8ca42d51f825d6f6522": "2026-12-02T08:21:37.798970+00:00",
+  "7abac7128a7b6e71dd844cd6b3784baa15bac9c6": "2026-12-02T08:21:37.798970+00:00",
+  "7d37ec7a7048c64321728bb7e4d3cce8e0b96e56": "2026-12-02T08:21:37.798970+00:00",
+  "7d63d070604ab527b69c4c851233657b11e471c1": "2026-12-02T08:21:37.798970+00:00",
+  "80fcb76450ab312987d0d4466d88603ce9bd7442": "2026-12-02T08:21:37.798970+00:00",
+  "84a861bbf7b8f0db44d29046d6e710441e0ba5e4": "2026-12-02T08:21:37.798970+00:00",
+  "86f9cca783aa18df4b599b702e81e73bb156636e": "2026-12-02T08:21:37.798970+00:00",
+  "8844de5399274f315502f7222e5b2dde6ad59afe": "2026-12-02T08:21:37.798970+00:00",
+  "88489e1724de0db3785f582b02395952db1004b9": "2026-12-02T08:21:37.798970+00:00",
+  "88ae26b8e3613056640939cea057779a2d42b038": "2026-12-02T08:21:37.798970+00:00",
+  "88e26b61fe7c84142612d67b1dfd4d4ba67dc17a": "2026-12-02T08:21:37.798970+00:00",
+  "88fc858ad86d8d83a9b0cde3ec7cd037d20982b6": "2026-12-02T08:21:37.798970+00:00",
+  "8a0e6603bee8ed8747be77d06312a978445f3fdd": "2026-12-02T08:21:37.798970+00:00",
+  "8bb26bb6bf5c66e732b94807d95cc29dd10ad752": "2026-12-02T08:21:37.798970+00:00",
+  "8d6bc81622ab878c35c3e666b9a7f52208fa74be": "2026-12-02T08:21:37.798970+00:00",
+  "8fa70bdb6ca49dd5ebdc2becaf4476ff20286580": "2026-12-02T08:21:37.798970+00:00",
+  "8ff58d2929d46de9988679eb257bb5f7e6d15ee1": "2026-12-02T08:21:37.798970+00:00",
+  "91d1c5790aede635eb9dfa3c15e5732986f46f81": "2026-12-02T08:21:37.798970+00:00",
+  "92f8d217811b819eba4d1bef9241118021a88f0f": "2026-12-02T08:21:37.798970+00:00",
+  "93da7e419812171fb6ec1ec2bb6e318dba63be00": "2026-12-02T08:21:37.798970+00:00",
+  "9401727bce724b4e4914aa704c4405dab52c25eb": "2026-12-02T08:21:37.798970+00:00",
+  "988e5e51ad3bf9bf8b652346ef21b31d39b0b554": "2026-12-02T08:21:37.798970+00:00",
+  "9c4a0cd28e02db1ef58589ebed16bf32a589f6a0": "2026-12-02T08:21:37.798970+00:00",
+  "a02277bb603d5d63a6a86efcd29b083bc86e56ba": "2026-12-02T08:21:37.798970+00:00",
+  "a324a47d2b063dd8353a3848191d833ba719f026": "2026-12-02T08:21:37.798970+00:00",
+  "a44adf8790bc57694e7a963639ccff154cc30c79": "2026-12-02T08:21:37.798970+00:00",
+  "a48370d2fabb8710f7f08e7e4c450a48bbc7f3e0": "2026-12-02T08:21:37.798970+00:00",
+  "a540730e587113d6208b583141f123c45efde9bd": "2026-12-02T08:21:37.798970+00:00",
+  "a5cab347e4d8ef9c9503325ba44fc9fcb03b1511": "2026-12-02T08:21:37.798970+00:00",
+  "aa1b9bbd3bb8b25284e072adf2345f7a44f4227b": "2026-12-02T08:21:37.798970+00:00",
+  "ad16e3a5dc6a6e16e38c28810e43ff8c72272a78": "2026-12-02T08:21:37.798970+00:00",
+  "ae2fb4c4ba9f9190b30647a5a078dfbfef3a913d": "2026-12-02T08:21:37.798970+00:00",
+  "b2173387d43b6840fd21bbbec92c41367d6a35d6": "2026-12-02T08:21:37.798970+00:00",
+  "b4f9049da54c30ff4d15a62a914bb0d990f7e8ba": "2026-12-02T08:21:37.798970+00:00",
+  "b54c97efd380f3b8984c8d04500c7f9417d89b2d": "2026-12-02T08:21:37.798970+00:00",
+  "b571af8766278e6a3e6db1a0c35ecdda81ecd84c": "2026-12-02T08:21:37.798970+00:00",
+  "b68491c61c723d8be178e5981d7e5a4791b348fc": "2026-12-02T08:21:37.798970+00:00",
+  "b68afa9698d4993fbbedf801505509e4530238ae": "2026-12-02T08:21:37.798970+00:00",
+  "ba0e8765d8ee19a57dec9c3194358a536bea948b": "2026-12-02T08:21:37.798970+00:00",
+  "ba4a6a79e7e5b5b337f5b467b82fffc401f8455e": "2026-12-02T08:21:37.798970+00:00",
+  "bd29a7dee5410fdb96faed0a2460754a92896f03": "2026-12-02T08:21:37.798970+00:00",
+  "bf540f1ee71beb3368040b8f4c31ccf199edd959": "2026-12-02T08:21:37.798970+00:00",
+  "c08c7f79ad449b881e44c2366f579d566e9e7074": "2026-12-02T08:21:37.798970+00:00",
+  "c688d247fdcef176acef73c82caa3e84392f5a96": "2026-12-02T08:21:37.798970+00:00",
+  "c82deda65d51b4ab461b9fcc4e6883d1d7072863": "2026-12-02T08:21:37.798970+00:00",
+  "c9676ffe570d69cd163430d37b3c1dc420592346": "2026-12-02T08:21:37.798970+00:00",
+  "c9a4e85282ab9d5fd3603ed013b61db73d3a9024": "2026-12-02T08:21:37.798970+00:00",
+  "ca118169327e804c5dc0719eb613d83f20cb0d8e": "2026-12-02T08:21:37.798970+00:00",
+  "cd4dba15b3d26506f109f479e50ae8cc2b5b7ead": "2026-12-02T08:21:37.798970+00:00",
+  "ce0ee8cc1cc0af5b82a7da4ca3d05612e1dbac3d": "2026-12-02T08:21:37.798970+00:00",
+  "d0068ff36cf254379637e3ba50fe264859711393": "2026-12-02T08:21:37.798970+00:00",
+  "d0a704bc85687db0b83b399e004fb48d9c0a5804": "2026-12-02T08:21:37.798970+00:00",
+  "d1829dfc643d82c3b26fa695f0e3514bca7be621": "2026-12-02T08:21:37.798970+00:00",
+  "d2828cc8f261df4fe2781335cda0afbf9c622274": "2026-12-02T08:21:37.798970+00:00",
+  "d3fdbf0f63962f9cd5b818ea5c0b9e42793ae3b6": "2026-12-02T08:21:37.798970+00:00",
+  "d6f42ef3f5f87a29bc350f3ee61b6c50e36968c7": "2026-12-02T08:21:37.798970+00:00",
+  "d7934217e3dfc82d9c0c01f9c9923d2feef1d55b": "2026-12-02T08:21:37.798970+00:00",
+  "dac160fe8e10c00f7d2d5d1c4124e6cf90da31bb": "2026-12-02T08:21:37.798970+00:00",
+  "dbdddd8d549cd8887732584a574e1dd15089c8ad": "2026-12-02T08:21:37.798970+00:00",
+  "dc1c03fa77e91e92d76264461e5539b213fc2ece": "2026-12-02T08:21:37.798970+00:00",
+  "dc787751d79c3a97b3260d2435cd64bb76f1ac40": "2026-12-02T08:21:37.798970+00:00",
+  "df01ab162e3c4cf82f0fd15140686c7bd68035e8": "2026-12-02T08:21:37.798970+00:00",
+  "e08667d4aa2787ab4c07d32dbd74f02dde886702": "2026-12-02T08:21:37.798970+00:00",
+  "e90428864c3b65e532b2517dd65cb97c701c5ade": "2026-12-02T08:21:37.798970+00:00",
+  "edb350bd5eeb86d1de46b92b332b4c5a6982b689": "2026-12-02T08:21:37.798970+00:00",
+  "ef0c5ab6c06895c8beadb6ab1f76ec4fd457f8db": "2026-12-02T08:21:37.798970+00:00",
+  "ef311491d474bbcc5fa00794ce032cf1e2127dc6": "2026-12-02T08:21:37.798970+00:00",
+  "f0387df66577c14083dc97158b2205251798948e": "2026-12-02T08:21:37.798970+00:00",
+  "f072c02af96b76c6b1d5019d57d70545188d0ffb": "2026-12-02T08:21:37.798970+00:00",
+  "f2913669d4a70ee93b3b457fb33452bbfe7c6bc1": "2026-12-02T08:21:37.798970+00:00",
+  "f826d55b70eb118aa11d676a19c99f6ff09dda23": "2026-12-02T08:21:37.798970+00:00",
+  "f9a00027e8003b973b6f52e2913edf6c91a372aa": "2026-12-02T08:21:37.798970+00:00",
+  "fbc86585a4c4cec86c80192b9cb94356da979599": "2026-12-02T08:21:37.798970+00:00",
+  "fd14a07f74f40f6e7e0158342f3bdedacc39f907": "2026-12-02T08:21:37.798970+00:00",
+  "fd15f4741b9130a5776557b11010c9b58eae12b9": "2026-12-02T08:21:37.798970+00:00",
+  "fd33c8a9ac9aee1ab3c0f87dc35e87907aac904d": "2026-12-02T08:21:37.798970+00:00",
+  "fd5a878aaa9c94bbd67eb38c449963972a6160ac": "2026-12-02T08:21:37.798970+00:00",
+  "fe381ec8167e8b90fdc4fcbbc935a97cb6f6243e": "2026-12-02T08:21:37.798970+00:00",
+  "fe49e7d01eb682695ae7baba8d1c05644c07e8a1": "2026-12-02T08:21:37.798970+00:00"
+ },
+ "stories": [
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "market",
+   "id": "88ae26b8e3613056640939cea057779a2d42b038",
+   "outlets": [
+    "동아일보"
+   ],
+   "posted_at": null,
+   "press": "동아일보",
+   "published": "2026-12-01T09:42:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "[월간자동차] 26년 10월, 신차·중고차 시장 동반 반등…전기차 등록 76...",
+   "titles_norm": [
+    "26년10월신차중고차시장동반반등전기차등록76"
+   ],
+   "url": "https://it.donga.com/110047/"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "062fc153b20c4aebbf8e8416603edb07bb1b31d1",
+   "outlets": [
+    "파이낸셜뉴스",
+    "머니투데이",
+    "뉴시스",
+    "연합뉴스",
+    "뉴데일리",
+    "재경일보",
+    "شبكة تواصل الإخبارية",
+    "리드경제",
+    "강원도민일보",
+    "직썰",
+    "국제신문",
+    "뉴스1",
+    "OhmyNews",
+    "www.dt.co.kr",
+    "데일리안",
+    "디지털데일리",
+    "스마트비즈",
+    "생생비즈플러스",
+    "화이트페이퍼",
+    "조세일보",
+    "뉴데일리 경제",
+    "토큰포스트",
+    "financialpost.co.kr",
+    "서울이코노미뉴스",
+    "seouleconews.com",
+    "newsian.co.kr",
+    "경기일보",
+    "delighti.co.kr",
+    "Investing.com 한국어",
+    "전자신문",
+    "fieldnews.kr",
+    "필드뉴스",
+    "whitepaper.co.kr",
+    "YTN 사이언스",
+    "tvchosun.com",
+    "천지일보",
+    "newscj.com",
+    "industrynews.co.kr",
+    "asiaa.co.kr",
+    "우리경제신문",
+    "미디어워치",
+    "mediawatch.kr",
+    "KBS",
+    "KBS 뉴스",
+    "metroseoul.co.kr",
+    "에너지경제",
+    "mediapen.com",
+    "서울경제TV",
+    "www.ebn.co.kr",
+    "EBN",
+    "SR타임스",
+    "srtimes.kr"
+   ],
+   "posted_at": null,
+   "press": "파이낸셜뉴스",
+   "published": "2026-12-01T23:30:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 핵심부품도 세액공제…배터리 구독료 유류비 수준으로",
+   "titles_norm": [
+    "전기차핵심부품도세액공제배터리구독료유류비수준으로",
+    "전기차부품도세액공제배터리리스제로가격40낮춘다",
+    "국산전기차배터리리스2년간허용핵심부품도생산세액공제",
+    "전기차핵심부품생산세액공제배터리리스제도입",
+    "국산전기차점유율50붕괴생산세액공제배터리구독으로반전",
+    "전기차세액공제추진배터리구독실증내년시행경제",
+    "전기차세액공제추진배터리구독실증내년시행",
+    "코나ev2000만원대뚝배터리구독세액공제에현대차숨통",
+    "국산전기차핵심부품생산세액공제배터리리스제로구매부담낮춘다",
+    "정부k전기차경쟁력회복총력세액공제배터리리스자율주행규제완화"
+   ],
+   "url": "https://www.fnnews.com/news/202612011517588086"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "1530393ab97daa4f51c70db84777e362568cc0aa",
+   "outlets": [
+    "연합뉴스"
+   ],
+   "posted_at": null,
+   "press": "연합뉴스",
+   "published": "2026-12-01T23:30:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "배터리 구독에 세액공제까지…국산 전기차 가격 부담 줄어드나",
+   "titles_norm": [
+    "배터리구독에세액공제까지국산전기차가격부담줄어드나"
+   ],
+   "url": "https://www.yna.co.kr/view/AKR20261201177700003?input=1195m"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "bd29a7dee5410fdb96faed0a2460754a92896f03",
+   "outlets": [
+    "뉴스핌",
+    "thepowernews.co.kr",
+    "더파워",
+    "한국정경신문",
+    "kpenews.com",
+    "gukjenews.com"
+   ],
+   "posted_at": null,
+   "press": "뉴스핌",
+   "published": "2026-12-01T23:30:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 배터리 '구독'해서 탄다…내년 1월 국산 2000대 시범 도입",
+   "titles_norm": [
+    "전기차배터리구독해서탄다내년1월국산2000대시범도입",
+    "정부전기차보조금개편내년국산차2000대배터리리스도입",
+    "전기차배터리도월구독제로내년국산차2000대시범",
+    "2027년전기차보조금및세제혜택개편총정리"
+   ],
+   "url": "https://www.newspim.com/news/view/20261202000083"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "b571af8766278e6a3e6db1a0c35ecdda81ecd84c",
+   "outlets": [
+    "Chosunbiz",
+    "조선비즈"
+   ],
+   "posted_at": null,
+   "press": "조선비즈",
+   "published": "2026-12-01T23:31:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "내년부터 전기차 배터리 구독한다… 부품 R&D에는 4448억 지원",
+   "titles_norm": [
+    "내년부터전기차배터리구독한다부품rd에는4448억지원"
+   ],
+   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/02/GESO6VHEOZDMFC2G222N7OC5ZU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "d0068ff36cf254379637e3ba50fe264859711393",
+   "outlets": [
+    "한국일보"
+   ],
+   "posted_at": null,
+   "press": "한국일보",
+   "published": "2026-12-01T23:30:00+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "5000만 원 전기차 3000만 원에 산다…배터리는 월 10만 원대 구독",
+   "titles_norm": [
+    "5000만원전기차3000만원에산다배터리는월10만원대구독"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XMEp6Y0k3R1VrdC15VkJhZHhvRnhKRzFxZWhodloxNFZKckJXNG9pOXp2ZkgtS09sRG5ad3lDbk9uWkM3Wm5BLWt3MHRhNV9CMDVGdFNHS2VtWS12STU5UU0xUi1SV1QyOGJ2UDhPNmhIZVHSAXNBVV95cUxNVzBKemNJN0dVa3QteVZCYWR4b0Z4SkcxcWVoaHZaMTRWSnJCVzRvaTl6dmZILUtPbERuWnd5Q25PblpDN1puQS1rdzB0YTVfQjA1RnRTR0tlbVktdkk1OVFNMVItUldUMjhidlA4TzZoSGVR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "8ff58d2929d46de9988679eb257bb5f7e6d15ee1",
+   "outlets": [
+    "한겨레",
+    "SBS",
+    "서울신문",
+    "SBS Biz",
+    "아시아경제"
+   ],
+   "posted_at": null,
+   "press": "한겨레",
+   "published": "2026-12-01T23:32:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "중국산 공세에…국산 전기차 2천대 ‘배터리 구독제’ 도입",
+   "titles_norm": [
+    "중국산공세에국산전기차2천대배터리구독제도입",
+    "공습에국산전기차값낮추고배터리구독제도입",
+    "저가전기차공세에맞불정부국산차생산공제배터리리스추진",
+    "저가공세에밀린k전기차정부세액공제배터리구독으로반격종",
+    "저가공세에밀린k전기차정부세액공제배터리구독으로반격"
+   ],
+   "url": "https://www.hani.co.kr/arti/economy/economy_general/1290099.html"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "ef0c5ab6c06895c8beadb6ab1f76ec4fd457f8db",
+   "outlets": [
+    "머니터링"
+   ],
+   "posted_at": null,
+   "press": "머니터링",
+   "published": "2026-12-01T23:46:09+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "전기차 배터리 리스제 도입과 산업 지원 방안",
+   "titles_norm": [
+    "전기차배터리리스제도입과산업지원방안"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90Q08xZU1MX0ltcXRuWC1QZlFpZUE5UWFkUklTNDdaV1l0TTJacTA1aHdOVXQ4MFVmU0pjUFQ3RTZhUlRPZGpKbG94UER6QQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "93da7e419812171fb6ec1ec2bb6e318dba63be00",
+   "outlets": [
+    "재경일보"
+   ],
+   "posted_at": null,
+   "press": "재경일보",
+   "published": "2026-12-01T23:57:00+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "2030년 전기차 200만대 생산 목표…배터리 리스도 허용 : 경제",
+   "titles_norm": [
+    "2030년전기차200만대생산목표배터리리스도허용경제"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00eWVYaUtVdm5EUjZKbm4teXBvaFduaDNLYVIwZlpJOGZXdDNQSEZFSlp3MWw3TEYtdDdqRFBaVzZNLWRxc0FwaDN1cw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "3efb1b45adbf10cc3a9cb37cabeadf7ea010d112",
+   "outlets": [
+    "아주경제"
+   ],
+   "posted_at": null,
+   "press": "아주경제",
+   "published": "2026-12-02T00:02:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "정부, 내년 자율주행 실증차량 3000대로 확대… 전기차 배터리 구독제 ...",
+   "titles_norm": [
+    "정부내년자율주행실증차량3000대로확대전기차배터리구독제도입",
+    "정부내년자율주행실증차량3000대로확대전기차배터리구독제"
+   ],
+   "url": "https://www.ajunews.com/view/20261201102442384"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "safety",
+   "id": "06bcad80a7bfa26727cc282acedfbc6066670b12",
+   "outlets": [
+    "연합뉴스",
+    "unn.net",
+    "머니투데이"
+   ],
+   "posted_at": null,
+   "press": "연합뉴스",
+   "published": "2026-12-02T00:00:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "한국기술교육대생들, 전기차 화재 자율 진압 로봇 선보여",
+   "titles_norm": [
+    "한국기술교육대생들전기차화재자율진압로봇선보여",
+    "전기차화재로봇이대응한다한국기술교육대가제트팀캡스톤디",
+    "전기차화재는로봇에게한기대가제트팀전력연구원장상"
+   ],
+   "url": "https://www.yna.co.kr/view/AKR20261202037800063?input=1195m"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "safety",
+   "id": "c82deda65d51b4ab461b9fcc4e6883d1d7072863",
+   "outlets": [
+    "kukinews.com",
+    "idsn.co.kr",
+    "뉴데일리",
+    "asiatoday.co.kr",
+    "ccdn.co.kr"
+   ],
+   "posted_at": null,
+   "press": "kukinews.com",
+   "published": "2026-12-02T00:32:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 화재 ‘자동 진화 로봇’ 개발…한기대 재학생팀 ‘대상’",
+   "titles_norm": [
+    "전기차화재자동진화로봇개발한기대재학생팀대상",
+    "전기차화재무인대응기술개발한국기술교육대학생팀대상수상",
+    "한기대학생팀전기차화재진압로봇으로캡스톤디자인대상",
+    "전기차화재진압로봇개발한한기대학생들대회대상",
+    "한기대학생들전기차화재대응로봇개발캡스톤디자인대상"
+   ],
+   "url": "https://www.kukinews.com/article/view/kuk202612020026"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "safety",
+   "id": "fd5a878aaa9c94bbd67eb38c449963972a6160ac",
+   "outlets": [
+    "hankooki.com",
+    "newsworker.co.kr",
+    "ccdn.co.kr",
+    "goodmorningcc.com",
+    "뉴스1",
+    "chungnamilbo.co.kr",
+    "wikitree.co.kr",
+    "뉴스핌"
+   ],
+   "posted_at": null,
+   "press": "hankooki.com",
+   "published": "2026-12-02T00:36:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "대전소방본부, 전기차 화재 대응 컨테이너 수조차 검증 시연",
+   "titles_norm": [
+    "대전소방본부전기차화재대응컨테이너수조차검증시연",
+    "대전소방본부전기차화재재발화막는컨테이너수조차시연회개최",
+    "대전소방본부전기차화재재발화막는다컨테이너수조차검증",
+    "대전소방본부전기차화재진압컨테이너수조차검증시연",
+    "대전소방본부전기차화재대응컨테이너수조차현장검증",
+    "대전소방본부컨테이너수조차현장적용성검증시연회전기차화재",
+    "대전소방본부전기차화재재발화막는수조차성능검증",
+    "대전소방전기차화재진압장비시연회개최"
+   ],
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7196718"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "8bb26bb6bf5c66e732b94807d95cc29dd10ad752",
+   "outlets": [
+    "Queen 이코노미퀸",
+    "queen.co.kr",
+    "KBS",
+    "쿠키뉴스",
+    "kukinews.com"
+   ],
+   "posted_at": null,
+   "press": "queen.co.kr",
+   "published": "2026-12-02T01:16:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 보조금 개편 추진…국산 전기차 배터리 구독 시대 열린다",
+   "titles_norm": [
+    "전기차보조금개편추진국산전기차배터리구독시대열린다",
+    "전기차배터리구독보조금우대추진",
+    "재생에너지많은지역전기차보조금우대배터리구독제추진"
+   ],
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=467256"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "dc1c03fa77e91e92d76264461e5539b213fc2ece",
+   "outlets": [
+    "티제이비",
+    "tjb.co.kr"
+   ],
+   "posted_at": null,
+   "press": "tjb.co.kr",
+   "published": "2026-12-02T01:28:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "[T나는 경제] 국산 전기차 점유율 20%p↓…세제지원·배터리 리스로 中공...",
+   "titles_norm": [
+    "국산전기차점유율20p세제지원배터리리스로공세맞짱",
+    "국산전기차점유율20p세제지원배터리리스로공"
+   ],
+   "url": "https://www.tjb.co.kr/news05/bodo/view/id/106809"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "3e7a9a249401fd3d3cb62b64a94f1d3c99555527",
+   "outlets": [
+    "중소기업신문"
+   ],
+   "posted_at": null,
+   "press": "중소기업신문",
+   "published": "2026-12-02T01:55:59+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "배터리 리스로 전기차값 낮춰 경쟁력 높인다",
+   "titles_norm": [
+    "배터리리스로전기차값낮춰경쟁력높인다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MUF9CWVZtei0taWtCcm5mRElyQmZMZnR5WEF4cVAwcTJyMGpHanNOd3B2VEhfbmpVSFlreWlxN0NMQURTdWxkUUcxNXZuWkZCd2FoRGVRalBwR2NYRlJSakk1QzlNTDNVUVExTGhB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "3f8a1b95dc45a80e8cad5c2d3d98fc295cee0f2c",
+   "outlets": [
+    "topstarnews.net"
+   ],
+   "posted_at": null,
+   "press": "topstarnews.net",
+   "published": "2026-12-02T02:12:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 보조금 개편…올해 살까, 내년까지 기다릴까",
+   "titles_norm": [
+    "전기차보조금개편올해살까내년까지기다릴까"
+   ],
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291324"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "ef311491d474bbcc5fa00794ce032cf1e2127dc6",
+   "outlets": [
+    "newstree.kr"
+   ],
+   "posted_at": null,
+   "press": "newstree.kr",
+   "published": "2026-12-02T02:14:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "테슬라도 제외되나?…전기차 보조금 문턱 다시 높인다",
+   "titles_norm": [
+    "테슬라도제외되나전기차보조금문턱다시높인다"
+   ],
+   "url": "https://www.newstree.kr/article/view/ntr202612020010"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "2488c93935ca5149343650ed4894007cd9556d15",
+   "outlets": [
+    "중앙일보"
+   ],
+   "posted_at": null,
+   "press": "중앙일보",
+   "published": "2026-12-02T02:23:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "안방 절반 내준 국산 전기차…‘한국판 IRA’ 도입하고 보조금 손질",
+   "titles_norm": [
+    "안방절반내준국산전기차한국판ira도입하고보조금손질"
+   ],
+   "url": "https://www.joongang.co.kr/article/25483866"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "competitor",
+   "id": "d0a704bc85687db0b83b399e004fb48d9c0a5804",
+   "outlets": [
+    "MTN 머니투데이방송",
+    "MTN"
+   ],
+   "posted_at": null,
+   "press": "MTN",
+   "published": "2026-12-02T02:24:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "현대차, 배터리 구독 서비스 확대…구독 차량 매매도 지원한다",
+   "titles_norm": [
+    "현대차배터리구독서비스확대구독차량매매도지원한다"
+   ],
+   "url": "https://news.mtn.co.kr/article/2026120117175317837"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "b4f9049da54c30ff4d15a62a914bb0d990f7e8ba",
+   "outlets": [
+    "스페셜경제"
+   ],
+   "posted_at": null,
+   "press": "스페셜경제",
+   "published": "2026-12-02T02:32:08+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "정부, 전기차 배터리 리스·세제 지원 확대",
+   "titles_norm": [
+    "정부전기차배터리리스세제지원확대"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bb1lkSjdkWjJLWHhIaHNvNFJNNFk2ZmtpX3RrYnRsTV91OW1mUGhfX3dKZm9XSi03WmFuZER5TmFiSnl5TEJFZFBGWmJ1bzJNNnM1dUR2ZGtFQkFSZE9GcEExWEJ0a1hTMlNWcA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "c9676ffe570d69cd163430d37b3c1dc420592346",
+   "outlets": [
+    "헤럴드경제",
+    "동아일보"
+   ],
+   "posted_at": null,
+   "press": "헤럴드경제",
+   "published": "2026-12-02T02:41:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "‘배터리 리스제’ 2년 허용…내년부터 국산 전기차 40% 싸진다",
+   "titles_norm": [
+    "배터리리스제2년허용내년부터국산전기차40싸진다",
+    "내년부터배터리구독하면전기차구입비40싸진다"
+   ],
+   "url": "https://biz.heraldcorp.com/article/10956594?ref=naver"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "safety",
+   "id": "d3fdbf0f63962f9cd5b818ea5c0b9e42793ae3b6",
+   "outlets": [
+    "siminilbo.co.kr"
+   ],
+   "posted_at": null,
+   "press": "siminilbo.co.kr",
+   "published": "2026-12-02T02:46:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "은평구, 공동주택 관리 종사자에 전기차 화재·범죄 대응 교육",
+   "titles_norm": [
+    "은평구공동주택관리종사자에전기차화재범죄대응교육"
+   ],
+   "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160275419518448"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "6299781ac36ba763a84247932594839bd1931f19",
+   "outlets": [
+    "동아일보",
+    "EV라운지"
+   ],
+   "posted_at": null,
+   "press": "동아일보",
+   "published": "2026-12-02T03:06:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "비수도권에 전기차 보조금 더 준다…‘배터리 구독 서비스’도 한시 시...",
+   "titles_norm": [
+    "비수도권에전기차보조금더준다배터리구독서비스도한시시",
+    "비수도권에전기차보조금더준다배터리구독서비스도한시시행"
+   ],
+   "url": "https://www.donga.com/news/Economy/article/all/20261202/135128161/1"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "988e5e51ad3bf9bf8b652346ef21b31d39b0b554",
+   "outlets": [
+    "보험매일",
+    "fins.co.kr"
+   ],
+   "posted_at": null,
+   "press": "fins.co.kr",
+   "published": "2026-12-02T04:54:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "전기차 배터리 리스 도입…자동차보험 제도도 손질",
+   "titles_norm": [
+    "전기차배터리리스도입자동차보험제도도손질"
+   ],
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110789"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "86f9cca783aa18df4b599b702e81e73bb156636e",
+   "outlets": [
+    "widedaily.com"
+   ],
+   "posted_at": null,
+   "press": "widedaily.com",
+   "published": "2026-12-02T05:18:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "보조금 소진 직격탄 맞은 현대차·기아 전기차, 판매량 반토막…업계 \"...",
+   "titles_norm": [
+    "보조금소진직격탄맞은현대차기아전기차판매량반토막업계"
+   ],
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305371"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "market",
+   "id": "5c3e22df2bf7301a7943ddd0c07662aae806b8aa",
+   "outlets": [
+    "fpn119.co.kr"
+   ],
+   "posted_at": null,
+   "press": "fpn119.co.kr",
+   "published": "2026-12-02T05:36:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "산청소방서, 폐차장 점검ㆍ전기차 폐배터리 관리 컨설팅",
+   "titles_norm": [
+    "산청소방서폐차장점검ㆍ전기차폐배터리관리컨설팅"
+   ],
+   "url": "http://fpn119.co.kr/260378"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "e90428864c3b65e532b2517dd65cb97c701c5ade",
+   "outlets": [
+    "머니투데이"
+   ],
+   "posted_at": null,
+   "press": "머니투데이",
+   "published": "2026-12-02T06:14:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "\"테슬라 사려 했는데\"…국산 전기차 보조금 우대 추진에 깊어진 고민",
+   "titles_norm": [
+    "테슬라사려했는데국산전기차보조금우대추진에깊어진고민"
+   ],
+   "url": "https://www.mt.co.kr/economy/2026/12/02/2026120214505415492"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "market",
+   "id": "7908a899aec3ff5d53aae8ca42d51f825d6f6522",
+   "outlets": [
+    "디지털데일리"
+   ],
+   "posted_at": null,
+   "press": "디지털데일리",
+   "published": "2026-12-02T06:36:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "꿈틀대는 전기차 시장, K-배터리 2028년 수주 공략 본격화 [배터리레이다...",
+   "titles_norm": [
+    "꿈틀대는전기차시장k배터리2028년수주공략본격화배터리레이다"
+   ],
+   "url": "https://www.ddaily.co.kr/page/view/2026120215165490178"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "market",
+   "id": "b68afa9698d4993fbbedf801505509e4530238ae",
+   "outlets": [
+    "fntoday.co.kr"
+   ],
+   "posted_at": null,
+   "press": "fntoday.co.kr",
+   "published": "2026-12-02T06:44:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "(사)한국배터리기술인협회, 베트남 유학생 16명 배터리성능평가사 자격...",
+   "titles_norm": [
+    "한국배터리기술인협회베트남유학생16명배터리성능평가사자격"
+   ],
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402506"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "core",
+   "id": "6d14fe323e0ec6010fd5b262a8f4efb4f710bd43",
+   "outlets": [
+    "스페셜타임스"
+   ],
+   "posted_at": null,
+   "press": "스페셜타임스",
+   "published": "2026-12-02T07:41:35+00:00",
+   "source": "google",
+   "status": "seeded",
+   "title": "전기차 배터리 리스 제 구조와 선택 기준 총정리 가이드",
+   "titles_norm": [
+    "전기차배터리리스제구조와선택기준총정리가이드"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TbTRPT0thTndnOVFDLUIzY19BTVFkLWFYekFGWlBQdmxwLWM4SnhUTHJ5dlJjeTJtUnlaU2tZUTM5RTNZSUp0MnFCMmVZR09ITmltd3NBcElkaDRLR3lWSE1kZWg0a0RXcElIVVJiOVpVNzg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T08:21:37.798970+00:00",
+   "group": "policy",
+   "id": "04a427a8765a68d844159acd26a6ec6cbe9bd7da",
+   "outlets": [
+    "breaknews.com"
+   ],
+   "posted_at": null,
+   "press": "breaknews.com",
+   "published": "2026-12-02T08:18:00+00:00",
+   "source": "naver",
+   "status": "seeded",
+   "title": "정희성 경남도의원, 전기차 보조금 도비 부족분 조기 확보 주문",
+   "titles_norm": [
+    "정희성경남도의원전기차보조금도비부족분조기확보주문"
+   ],
+   "url": "http://www.breaknews.com/1256146"
+  }
+ ],
  "version": 1
 }
