@@ -56,11 +56,20 @@ class MatchTest(unittest.TestCase):
         self.assertFalse(matches_group(art("구독 서비스 출시", "배터리 구독"), core, "배터리 구독"))
 
     def test_title_or_description_match(self):
-        comp = GROUPS["competitor"]
-        a = art("구독 서비스 출시", "전기차 배터리 구독 소식")
-        self.assertTrue(matches_group(a, comp, "현대차 배터리 구독") or True)
+        from dataclasses import replace
+
+        loose = replace(GROUPS["competitor"], match="title_or_desc")
         b = art("현대차, 구독 서비스 출시", "현대차 배터리 구독 확대")
-        self.assertTrue(matches_group(b, comp, "현대차 배터리 구독"))
+        self.assertTrue(matches_group(b, loose, "현대차 배터리 구독"))
+        self.assertFalse(matches_group(art("구독 서비스 출시", "오늘 소식"), loose, "현대차 배터리 구독"))
+
+    def test_competitor_needs_name_in_title(self):
+        # 26-12-02 네이버 요약에만 현대차가 나오는 정부 발표 기사가 [경쟁사]로 잡히던 것
+        comp = GROUPS["competitor"]
+        policy = art("국산 전기차 점유율 50% 붕괴…생산세액공제·배터리 구독으로 반전", "현대차 배터리 구독 상품도 확대")
+        self.assertFalse(matches_group(policy, comp, "현대차 배터리 구독"))
+        own = art("현대차, 배터리 구독 서비스 확대…구독 차량 매매도 지원", "")
+        self.assertTrue(matches_group(own, comp, "현대차 배터리 구독"))
 
     def test_spaces_removed_fallback(self):
         core = GROUPS["core"]
