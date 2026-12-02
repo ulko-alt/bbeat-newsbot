@@ -15,7 +15,9 @@ from typing import Mapping
 from newsbot.filters import clean_text, clean_title
 from newsbot.press import press_from_url
 
-NAVER_ENDPOINT = "https://openapi.naver.com/v1/search/news.json"
+# 26-12 검색 API 는 네이버 개발자센터에서 NAVER API HUB(네이버 클라우드)로 옮겨 갔다.
+# 문서 https://api.ncloud-docs.com/docs/naver-api-hub-search-news (하루 25,000회 · 한시 무료)
+NAVER_ENDPOINT = "https://naverapihub.apigw.ntruss.com/search/v1/news"
 GOOGLE_ENDPOINT = "https://news.google.com/rss/search"
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
@@ -156,10 +158,10 @@ def _http_get(url: str, headers: dict[str, str]) -> bytes:
 
 
 def fetch_naver(query: str, keys: NaverKeys) -> list[Article]:
-    params = urllib.parse.urlencode({"query": query, "display": 100, "sort": "date"})
+    params = urllib.parse.urlencode({"query": query, "display": 100, "sort": "date", "format": "json"})
     headers = {
-        "X-Naver-Client-Id": keys.client_id,
-        "X-Naver-Client-Secret": keys.client_secret,
+        "X-NCP-APIGW-API-KEY-ID": keys.client_id,
+        "X-NCP-APIGW-API-KEY": keys.client_secret,
         "User-Agent": USER_AGENT,
     }
     raw = _http_get(f"{NAVER_ENDPOINT}?{params}", headers)
