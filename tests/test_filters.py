@@ -86,3 +86,12 @@ class MatchTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TrailingSeparatorTest(unittest.TestCase):
+    def test_trailing_pipe_and_dash_removed(self):
+        from newsbot.filters import clean_title
+
+        self.assertEqual(clean_title("자율주행 규제 푼다 |"), "자율주행 규제 푼다")
+        self.assertEqual(clean_title("배터리 리스 도입 -"), "배터리 리스 도입")
+        self.assertEqual(clean_title("정상 제목 A-B"), "정상 제목 A-B")

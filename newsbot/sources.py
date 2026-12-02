@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from typing import Mapping
 
-from newsbot.filters import clean_text
+from newsbot.filters import clean_text, clean_title
 from newsbot.press import press_from_url
 
 NAVER_ENDPOINT = "https://openapi.naver.com/v1/search/news.json"
@@ -76,7 +76,7 @@ def parse_naver_json(data: dict, query: str = "", group_id: str = "") -> list[Ar
     articles: list[Article] = []
     for item in data.get("items") or []:
         try:
-            title = clean_text(item.get("title", ""))
+            title = clean_title(item.get("title", ""))
             description = clean_text(item.get("description", ""))
             url = (item.get("originallink") or item.get("link") or "").strip()
             published = _parse_pubdate(item["pubDate"])
@@ -109,7 +109,7 @@ def parse_google_rss(data: bytes, query: str = "", group_id: str = "") -> list[A
         src = item.find("source")
         press = clean_text(src.text) if src is not None and src.text else ""
 
-        title = clean_text(raw_title)
+        title = clean_title(raw_title)
         if press and title.endswith(f" - {press}"):
             title = title[: -len(f" - {press}")].rstrip()
         elif not press and " - " in title:

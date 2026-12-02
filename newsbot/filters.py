@@ -26,7 +26,12 @@ def clean_text(text: str | None) -> str:
     return _WS_RE.sub(" ", text).strip()
 
 
-clean_title = clean_text
+_TRAILING_SEP_RE = re.compile(r"\s*[|\-–—:]+\s*$")
+
+
+def clean_title(text: str | None) -> str:
+    """clean_text + 끝에 남은 구분 기호(「… 푼다 |」) 제거."""
+    return _TRAILING_SEP_RE.sub("", clean_text(text))
 
 
 def normalize_title(title: str) -> str:
