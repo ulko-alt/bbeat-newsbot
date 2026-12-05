@@ -8,7 +8,7 @@
   "2026-12-05T08:30",
   "2026-12-05T17:30"
  ],
- "saved_at": "2026-12-05T12:34:59.906665+00:00",
+ "saved_at": "2026-12-05T20:51:57.782649+00:00",
  "seen_urls": {
   "009e1ed5b1074a524dda17c00f0accf5fe0a09f0": "2026-12-02T08:23:39.088281+00:00",
   "020f8e5d071c3e63a95459aa23b694d21b648da3": "2026-12-02T08:21:37.798970+00:00",
@@ -82,6 +82,7 @@
   "2a15487406a62e1c88f6d0758a33b1efabd8ac96": "2026-12-03T12:00:03.897480+00:00",
   "2a76d8ccd6fe36357b18738d00d0c57c0b6091d2": "2026-12-04T07:48:57.014421+00:00",
   "2c3b145a71bb009ab6a5fb595afa358a9a97cdde": "2026-12-02T08:23:39.088281+00:00",
+  "2cb9df05e2531218e28431c63fa1b194cdac0353": "2026-12-05T20:51:57.782649+00:00",
   "2ebec85b6f83034df88c988ab4c0730eba3d463a": "2026-12-03T12:00:03.897480+00:00",
   "2f8ba3db8c564c4b37168f705e18fa9d8f3b9da5": "2026-12-02T08:46:31.271421+00:00",
   "2fadb40d788e679e42453a83cec3dd30c7a2b506": "2026-12-04T07:48:57.014421+00:00",
@@ -91,6 +92,7 @@
   "325e4fc54eb7edf352d51e3c6364300c73f62962": "2026-12-02T08:21:37.798970+00:00",
   "32fdb0024be4c4ae46b2dabfa6977952437e11f9": "2026-12-03T12:00:03.897480+00:00",
   "34332d9da1b35dd577fa77daf0c60da3c1b8b20e": "2026-12-03T12:00:03.897480+00:00",
+  "34ec8a328d490dcff8bd68333fd8f6cd102345b4": "2026-12-05T20:51:57.782649+00:00",
   "3549f00abbe9abe3f47075ed30c013bcf004722a": "2026-12-02T08:21:37.798970+00:00",
   "363d60befdec003256586b7508c5dcaea9415ebd": "2026-12-03T12:00:03.897480+00:00",
   "36770b3a84a364e71782452f21f5a93681235d17": "2026-12-05T03:34:27.276711+00:00",
@@ -173,6 +175,7 @@
   "69bc19269bc9927a44eafc3f8a10fbeb0d08fb35": "2026-12-02T08:23:39.088281+00:00",
   "69f272b3d9117c3e99e300681805b0d3f5fe9d1b": "2026-12-02T08:23:39.088281+00:00",
   "6af0f9f18d4cea9e2585fd7ba47cdf4807bc2460": "2026-12-02T08:23:39.088281+00:00",
+  "6bfef6e0867e5173c0c98236e3c2b8a357b1dd7a": "2026-12-05T20:51:57.782649+00:00",
   "6c91c7463beaaf04986d9ce594129d2272053df2": "2026-12-02T08:46:31.271421+00:00",
   "6ce5f5b3750363135a2f41033221863ee72cde4b": "2026-12-02T08:46:31.271421+00:00",
   "6d14fe323e0ec6010fd5b262a8f4efb4f710bd43": "2026-12-02T08:21:37.798970+00:00",
@@ -219,6 +222,7 @@
   "88e26b61fe7c84142612d67b1dfd4d4ba67dc17a": "2026-12-02T08:21:37.798970+00:00",
   "88fc858ad86d8d83a9b0cde3ec7cd037d20982b6": "2026-12-02T08:21:37.798970+00:00",
   "8900437e9ea35c9959e1414080831fb9153b9037": "2026-12-02T08:23:39.088281+00:00",
+  "89a37265819f61aa5aad34261057780247197b89": "2026-12-05T20:51:57.782649+00:00",
   "8a0e6603bee8ed8747be77d06312a978445f3fdd": "2026-12-02T08:21:37.798970+00:00",
   "8a8ee4e6c72f6537ac85f496a2c96f168bd4958d": "2026-12-04T07:48:57.014421+00:00",
   "8ac76e7ebbe4aa4390d31a3ae2479c2349597689": "2026-12-03T12:00:03.897480+00:00",
@@ -269,6 +273,7 @@
   "aa231a4d12f9851e159ccc5f5375232c3cd1ee8f": "2026-12-02T08:23:39.088281+00:00",
   "aa6b4d4919dbc128f96645dfcf0839785c7471f8": "2026-12-05T12:34:59.906665+00:00",
   "ad16e3a5dc6a6e16e38c28810e43ff8c72272a78": "2026-12-02T08:21:37.798970+00:00",
+  "ad5f35ed43bf05d226d7fc2943e1a03629ff38ad": "2026-12-05T20:51:57.782649+00:00",
   "ad918d40541b93b4d3db60acba166a9bb3bbdd5a": "2026-12-03T12:00:03.897480+00:00",
   "ad9fdd262e4e890b95f64940bf57ac2e4c17dd0d": "2026-12-04T16:54:15.265720+00:00",
   "ae2fb4c4ba9f9190b30647a5a078dfbfef3a913d": "2026-12-02T08:21:37.798970+00:00",
@@ -1872,7 +1877,8 @@
    "title": "전자·전기차 배터리 열관리 수요가 이끄는 육방정 질화붕소 분말 시장, 2035년까지 성장 전망",
    "titles_norm": [
     "전자전기차배터리열관리수요가이끄는육방정질화붕소분말시장2035년까지성장전망",
-    "2035년배터리운송시험장비시장전기차안전규정준수가성장견인"
+    "2035년배터리운송시험장비시장전기차안전규정준수가성장견인",
+    "전기차배터리재생플라스틱케이싱시장2035년전망규제와경량화가성장견인"
    ],
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUzBqWVAydjZwS2t3cXFyMm5jTlZOa0ZpRmRUcHo0OUctUkJlVzBZODNSZVpqMTF3T3cxZmc1Q2lSZXBxbnVxN1R0ZFpNLVBRRmJIN09oWWtOUjhOcmVsTWNBUXA2a1l2c1ZxN1hvWW5zRWJLLXAwX2F3M20tYVlib3JQb2lNbG9pcVRiN2dBTkcxMUNRNjdSOGNfWUpzOXBjdU96MlVYV1hPMzlsMExoaDBZV3lPampVa00yUmdkU3I3dWRwSzJTa2ZhYWswZ0t3MFdoVXRIMWROWWFmWUNNd090UEtGc1U4Qk9v?oc=5"
   },
@@ -2405,6 +2411,78 @@
     "전기차넘어전력망으로정부ess예산8095억원k배터리새수요기반"
    ],
    "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
+  },
+  {
+   "first_seen": "2026-12-05T20:51:57.782649+00:00",
+   "group": "market",
+   "id": "ad5f35ed43bf05d226d7fc2943e1a03629ff38ad",
+   "outlets": [
+    "전자신문"
+   ],
+   "posted_at": null,
+   "press": "전자신문",
+   "published": "2026-12-05T11:27:34+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[포토] FITI시험연구원의 전기차 배터리 안전성 시험 과정",
+   "titles_norm": [
+    "fiti시험연구원의전기차배터리안전성시험과정"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxQdUtqZy1PYlJKdEgwd2xGUDMyMFVDUDB3Z0QtRkplVENnRk40MFMxU1lSaWxkREZsSUdlM05BQTNYdmNHTFUzeS1vN09DbUxhZU93alFoSEE1VVA4X0JOMHlUbU82OEJVcTlsVWN5SGpNQS1DUVkyQWdQeUVtM2p6YmFSV3d3OEk3NWVYMG92elJUTXVSeUdINUZWSWlweFAwcnJVWkhiY2lsdXNFVUtNVGZoR2I2OXlxT3JhdFdmTnBJbnc1TzA4eGpybzNFVDhiT0tDaGtzOWlhN3puVFFVVjVRN21WRExTWXdKcHZWMW4zdk95bVlYVDJGYlZfTG0ydER1bUxUMmdaWkgzbVIxdGRZQXFMU2QyNk1hRV95SFc5ZUpRZnVsTGkzdVp4QmJPaUU0bVllZDJPMFZBelVOcE00OG9KQ29NMjhFUVQ1eFBWb1lTR2s1c19yeDJFRkpfS0lheUhncHlLQWNqYkdvUDRtYVlselpuZ2ZVSVFXZ3ctVEwxZkJuWGREeTBOOGpMNFJXbDNSdXJnMVJZYUo0d2I0SENiYnNiMEw2X0U5N1NhSUhEM2dRLVVLRER5c3FGOFcxYlUxUGFOQkZJeTFpRGZmU25lRExJM1VWZzhGQlRBS1JOb1FVMmtMRG5TNllwX0EyQjFLTUtZZUNxMmZjcFptRW1mYVQxUWdwVjlhWlRtM012NzduUzB5UXgzQng0Y2szSmxqRE9BRFlNSEtRUjRRSVZJWjMxQkRFMzVpS21FUGNHakQ1bWU5YXNabXM3RGl2N0w1eXdtWFk1VWtzZEVCem5CT2VTLTFyam10RE5NQTk2aU1VREVYX212MVRuckJSUFdjTnFaRWVHdTB6ellocVNIZ1ZPeXZyZ1ZiWmZadks5RFRycHRqN1BVZGNEd25lZzhBdXI4RXB5YnBQaTl4bzdTS2FSbHc4ZmZrbjNzTTR4YmxLenZFRUM5dG04YXdXWnUxUXh4eUNUaWFWdERVM0dESldfMFpCTDhfaGR2YTdTNkln?oc=5"
+  },
+  {
+   "first_seen": "2026-12-05T20:51:57.782649+00:00",
+   "group": "core",
+   "id": "6bfef6e0867e5173c0c98236e3c2b8a357b1dd7a",
+   "outlets": [
+    "ftimes.kr"
+   ],
+   "posted_at": "2026-12-05T20:51:57.782649+00:00",
+   "press": "ftimes.kr",
+   "published": "2026-12-05T14:00:00+00:00",
+   "source": "naver",
+   "status": "posted",
+   "title": "일본 삿포로 자유여행 보조배터리 대여 챠지스팟…사용법·가격·반납 방...",
+   "titles_norm": [
+    "일본삿포로자유여행보조배터리대여챠지스팟사용법가격반납방"
+   ],
+   "url": "https://www.ftimes.kr/news/articleView.html?idxno=41509"
+  },
+  {
+   "first_seen": "2026-12-05T20:51:57.782649+00:00",
+   "group": "policy",
+   "id": "2cb9df05e2531218e28431c63fa1b194cdac0353",
+   "outlets": [
+    "부천뉴스"
+   ],
+   "posted_at": null,
+   "press": "부천뉴스",
+   "published": "2026-12-05T14:20:47+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "국비 163억 원 반납한 부천시의 엉터리 전기차 보조금 행정",
+   "titles_norm": [
+    "국비163억원반납한부천시의엉터리전기차보조금행정"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90dWRjalhxTDI0WUFkTDNUWkt2ZU0zX1FmaHh3a1NmRGhIZzNfM2dtOGhWaG9TaWtWdUR6SzlOcDJpOV81dElOVk9lVHgzVVdvMDJCUTdGelpLZXFIUzRiZjBOWXlGbXVmZnBYYmpR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-05T20:51:57.782649+00:00",
+   "group": "market",
+   "id": "89a37265819f61aa5aad34261057780247197b89",
+   "outlets": [
+    "g-enews.com"
+   ],
+   "posted_at": null,
+   "press": "g-enews.com",
+   "published": "2026-12-05T18:50:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수",
+   "titles_norm": [
+    "현대차중국전략전기차머큐리콘셉트로100초배터리교환승부수"
+   ],
+   "url": "https://www.g-enews.com/view.php?ud=2026120520274290822bd56fbc3c_1"
   }
  ],
  "version": 1
