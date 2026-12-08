@@ -10,7 +10,9 @@ cluster_window_hours = 72
 lookback_hours = 24                 # 발행 후 이 시간 안의 기사만 본다
 retention_days = 7
 google_sleep_seconds = 3.0
-exclude = ["주가", "특징주", "목표가", "목표주가", "증시", "코스피", "코스닥", "ETF", "상한가", "하한가", "공매도", "수급", "수혜주", "테마주", "투자의견"]
+exclude = ["주가", "특징주", "목표가", "목표주가", "증시", "코스피", "코스닥", "ETF", "상한가", "하한가", "공매도", "수급", "수혜주", "테마주", "투자의견", "관련주"]
+# 빼는 출처: 언론사 이름이나 기사 주소에 이 글자가 들어가면 뺀다 (26-12-08 해외 짜깁기·블로그)
+exclude_sources = ["Vietnam.vn", "IndexBox", "Simply Wall St", "Dosya Haber", "Naver Blog", "blog.naver.com", "tistory.com", "brunch.co.kr", "شبكة"]
 
 [[groups]]
 id = "competitor"
@@ -30,6 +32,7 @@ match = "title"            # title | title_or_desc : 검색어의 낱말이 모�
 queries = ["배터리 구독", "배터리 리스", "배터리 대여", "전기차 구독", "BaaS", "배터리 소유권 분리", "배터리 분리 등록"]
 [groups.require_any]
 "BaaS" = ["배터리"]
+"배터리 대여" = ["전기차", "전기자동차", "EV"]   # 26-12-08 여행용 보조배터리 대여 기사가 [사업 직결]로 올라감
 
 [[groups]]
 id = "market"

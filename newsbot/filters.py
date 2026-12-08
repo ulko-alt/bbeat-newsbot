@@ -27,11 +27,14 @@ def clean_text(text: str | None) -> str:
 
 
 _TRAILING_SEP_RE = re.compile(r"\s*[|\-–—:]+\s*$")
+# 이모지(그림 문자·결합 문자). 슬랙이 :zap: 같은 꼴로 바꿔 제목이 지저분해진다
+_EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]+")
 
 
 def clean_title(text: str | None) -> str:
     """clean_text + 끝에 남은 구분 기호(「… 푼다 |」) 제거."""
-    return _TRAILING_SEP_RE.sub("", clean_text(text))
+    text = _WS_RE.sub(" ", _EMOJI_RE.sub("", clean_text(text))).strip()
+    return _TRAILING_SEP_RE.sub("", text)
 
 
 def normalize_title(title: str) -> str:
@@ -81,6 +84,12 @@ def is_fresh(article: "Article", now: datetime, lookback_hours: int) -> bool:
     return article.published >= now - timedelta(hours=lookback_hours)
 
 
+def is_blocked_source(article: "Article", blocked: tuple[str, ...] | list[str]) -> bool:
+    """언론사 이름이나 기사 주소에 빼는 출처 글자가 들어 있으면 True."""
+    hay = f"{article.press} {article.url}".lower()
+    return any(word and word.lower() in hay for word in blocked)
+
+
 def keep_article(
     article: "Article",
     group: "Group",
@@ -91,5 +100,6 @@ def keep_article(
     return (
         is_fresh(article, now, settings.lookback_hours)
         and not is_excluded(article.title, settings.exclude)
+        and not is_blocked_source(article, settings.exclude_sources)
         and matches_group(article, group, query)
     )

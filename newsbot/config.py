@@ -32,6 +32,7 @@ class Settings:
     event_threshold: float = 0.25
     event_min_bigrams: int = 4
     cluster_stopwords: tuple[str, ...] = ()
+    exclude_sources: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -83,6 +84,7 @@ def load_config(path: str | Path) -> Config:
         event_threshold=float(s.get("event_threshold", 0.25)),
         event_min_bigrams=int(s.get("event_min_bigrams", 4)),
         cluster_stopwords=tuple(s.get("cluster_stopwords", ())),
+        exclude_sources=tuple(s.get("exclude_sources", ())),
     )
     for t in settings.digest_times:
         if not _HHMM.match(t):

@@ -104,3 +104,43 @@ class TrailingSeparatorTest(unittest.TestCase):
         self.assertEqual(clean_title("자율주행 규제 푼다 |"), "자율주행 규제 푼다")
         self.assertEqual(clean_title("배터리 리스 도입 -"), "배터리 리스 도입")
         self.assertEqual(clean_title("정상 제목 A-B"), "정상 제목 A-B")
+
+
+class NoiseFix261208Test(unittest.TestCase):
+    """26-12-08 #news 점검에서 나온 잡음."""
+
+    def test_battery_rental_needs_ev_context(self):
+        core = GROUPS["core"]
+        travel = art("일본 삿포로 자유여행 보조배터리 대여 챠지스팟…사용법·가격", "")
+        self.assertFalse(keep_article(travel, core, "배터리 대여", CFG.settings, NOW))
+        ev = art("전기차 배터리 대여로 차값 40% 낮춘다", "")
+        self.assertTrue(keep_article(ev, core, "배터리 대여", CFG.settings, NOW))
+
+    def test_related_stock_word_excluded(self):
+        market = GROUPS["market"]
+        stock = art("전기차 순환경제 확대 기대감… 폐배터리 관련주 옥석 가리기 사용후 배터리", "")
+        self.assertFalse(keep_article(stock, market, "사용후 배터리", CFG.settings, NOW))
+
+    def test_blocked_sources_by_press_and_url(self):
+        from dataclasses import replace
+
+        market = GROUPS["market"]
+        base = art("전기차 배터리 시장 2035년 전망", "")
+        self.assertTrue(keep_article(base, market, "전기차 배터리", CFG.settings, NOW))
+        for press, url in [
+            ("IndexBox", base.url),
+            ("Vietnam.vn", base.url),
+            ("Simply Wall St", base.url),
+            ("테스트", "https://blog.naver.com/someone/123"),
+        ]:
+            blocked = replace(base, press=press, url=url)
+            self.assertFalse(keep_article(blocked, market, "전기차 배터리", CFG.settings, NOW), press)
+
+    def test_emoji_removed_from_title(self):
+        from newsbot.filters import clean_title
+
+        self.assertEqual(
+            clean_title("전기차 배터리 구독제: 초기 비용 최대 40% 저렴해져요 ⚡🚗"),
+            "전기차 배터리 구독제: 초기 비용 최대 40% 저렴해져요",
+        )
+        self.assertEqual(clean_title("K배터리 점유율 25%↓…中 57%"), "K배터리 점유율 25%↓…中 57%")
