@@ -10,7 +10,7 @@ cluster_window_hours = 72
 lookback_hours = 24                 # 발행 후 이 시간 안의 기사만 본다
 retention_days = 7
 google_sleep_seconds = 3.0
-exclude = ["주가", "특징주", "목표가", "목표주가", "증시", "코스피", "코스닥", "ETF", "상한가", "하한가", "공매도", "수급", "수혜주", "테마주", "투자의견", "관련주", "장비주", "소재주", "대장주"]
+exclude = ["주가", "특징주", "목표가", "목표주가", "증시", "코스피", "코스닥", "ETF", "상한가", "하한가", "공매도", "수급", "수혜주", "테마주", "투자의견", "관련주", "장비주", "소재주", "대장주", "株", "종목"]
 # 빼는 출처: 언론사 이름이나 기사 주소에 이 글자가 들어가면 뺀다 (26-12-08 해외 짜깁기·블로그)
 exclude_sources = ["Vietnam.vn", "IndexBox", "Simply Wall St", "Dosya Haber", "Naver Blog", "blog.naver.com", "tistory.com", "brunch.co.kr", "شبكة", "Investing.com", "TradingView"]
 
