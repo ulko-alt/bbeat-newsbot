@@ -34,7 +34,7 @@ jobs:
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           MODE: ${{ github.event_name == 'schedule' && 'normal' || inputs.mode }}
-        run: python -m newsbot.run --mode "$MODE"
+        run: python -u -m newsbot.run --mode "$MODE"   # -u: 취소돼도 로그가 남게 바로 출력
       - name: Commit state
         if: always()
         run: |

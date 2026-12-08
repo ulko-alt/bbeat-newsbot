@@ -282,5 +282,45 @@ class InstantGroupOrderTest(unittest.TestCase):
         self.assertIn("*[경쟁사]*", rec.sent[0][0])
 
 
+class RealFetcherGuardTest(unittest.TestCase):
+    """26-12-08 수집 단계에서 10분 제한에 걸려 취소된 실행 대비."""
+
+    def _fetcher(self, clock):
+        from newsbot.config import load_config
+        from newsbot.run import RealFetcher
+        from newsbot.sources import NaverKeys
+
+        cfg = load_config(ROOT / "keywords.toml")
+        return RealFetcher(cfg.settings, NaverKeys("id", "secret"), clock=clock), cfg
+
+    def test_budget_stops_fetching(self):
+        from unittest import mock
+
+        now = [0.0]
+        fetcher, cfg = self._fetcher(lambda: now[0])
+        group = cfg.groups[0]
+        with mock.patch("newsbot.run.fetch_naver", return_value=[]) as naver, \
+                mock.patch("newsbot.run.fetch_google", return_value=[]) as google, \
+                mock.patch("newsbot.run.time.sleep"):
+            fetcher(group, "q1")
+            now[0] = 10_000.0  # 한도를 넘김
+            self.assertEqual(fetcher(group, "q2"), [])
+            self.assertEqual(naver.call_count, 1)
+            self.assertEqual(google.call_count, 1)
+
+    def test_naver_disabled_after_consecutive_failures(self):
+        from unittest import mock
+
+        from newsbot.sources import SourceError
+
+        fetcher, cfg = self._fetcher(lambda: 0.0)
+        group = cfg.groups[0]
+        with mock.patch("newsbot.run.fetch_naver", side_effect=SourceError("timeout")) as naver, \
+                mock.patch("newsbot.run.fetch_google", return_value=[]), \
+                mock.patch("newsbot.run.time.sleep"):
+            for q in ["a", "b", "c", "d", "e"]:
+                fetcher(group, q)
+            self.assertEqual(naver.call_count, 3)
+
 if __name__ == "__main__":
     unittest.main()

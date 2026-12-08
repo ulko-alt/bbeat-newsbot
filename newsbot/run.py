@@ -48,6 +48,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG = ROOT / "keywords.toml"
 DEFAULT_STATE = ROOT / "state" / "seen.json"
 NAVER_SLEEP_SECONDS = 0.2
+# 26-12-08 Actions 서버 네트워크가 막혀 요청마다 15초 제한·재시도로 10분 제한에 걸려 취소된 일
+FETCH_BUDGET_SECONDS = 240  # 수집에 쓰는 시간 한도. 넘으면 남은 검색어는 건너뛰고 모은 것으로 게시한다
+NAVER_FAIL_LIMIT = 3  # 네이버가 연달아 이만큼 실패하면 이번 실행에서는 더 부르지 않는다
 TITLES_CAP = 10
 TEST_PREFIX = "[시험] "
 TEST_DIGEST_SIZE = 5
@@ -63,25 +66,44 @@ def url_id(url: str) -> str:
 class RealFetcher:
     """실제 네이버·구글 호출. 구글이 429 를 주면 이번 실행에서는 더 부르지 않는다."""
 
-    def __init__(self, settings: Settings, naver: Optional[NaverKeys]) -> None:
+    def __init__(
+        self,
+        settings: Settings,
+        naver: Optional[NaverKeys],
+        clock: Callable[[], float] = time.monotonic,
+    ) -> None:
         self._settings = settings
         self._naver = naver
         self._naver_calls = 0
+        self._naver_fails = 0
         self._google_calls = 0
         self._google_blocked = False
+        self._clock = clock
+        self._started = clock()
+        self._over_budget = False
         if naver is None:
             print("::warning::NAVER keys missing, Google only")
 
     def __call__(self, group: Group, query: str) -> list[Article]:
         found: list[Article] = []
+        if self._clock() - self._started > FETCH_BUDGET_SECONDS:
+            if not self._over_budget:
+                self._over_budget = True
+                print(f"::warning::수집 시간 {FETCH_BUDGET_SECONDS}초를 넘어 남은 검색어는 건너뜀 ({group.id}/{query}부터)")
+            return found
         if self._naver is not None:
             if self._naver_calls:
                 time.sleep(NAVER_SLEEP_SECONDS)
             self._naver_calls += 1
             try:
                 found += fetch_naver(query, self._naver)
+                self._naver_fails = 0
             except SourceError as e:
+                self._naver_fails += 1
                 print(f"warning: 네이버 {group.id}/{query} 실패 ({e})")
+                if self._naver_fails >= NAVER_FAIL_LIMIT:
+                    self._naver = None
+                    print(f"::warning::네이버가 {NAVER_FAIL_LIMIT}번 연달아 실패해 이번 실행은 네이버 호출을 멈춤")
         if not self._google_blocked:
             if self._google_calls:
                 time.sleep(self._settings.google_sleep_seconds)
