@@ -48,6 +48,13 @@ class ExcludeTest(unittest.TestCase):
         self.assertTrue(is_excluded("etf 신규 상장", excl))
         self.assertFalse(is_excluded("배터리 구독 출시", excl))
 
+    def test_stock_terms_in_matching_battery_headlines(self):
+        market = GROUPS["market"]
+        for word in ("수혜주", "테마주", "투자의견", "장비주", "소재주", "대장주", "株", "종목"):
+            with self.subTest(word=word):
+                stock = art(f"전기차 배터리 {word} 동향")
+                self.assertFalse(keep_article(stock, market, "전기차 배터리", CFG.settings, NOW))
+
 
 class MatchTest(unittest.TestCase):
     def test_title_only_match(self):
@@ -131,10 +138,18 @@ class NoiseFix261208Test(unittest.TestCase):
             ("IndexBox", base.url),
             ("Vietnam.vn", base.url),
             ("Simply Wall St", base.url),
+            ("Dosya Haber", base.url),
+            ("شبكة", base.url),
+            ("Naver Blog", base.url),
+            ("Investing.com", base.url),
+            ("테스트", "https://example.com/feed/tradingview/1"),
+            ("테스트", "https://example.com/feed/tistory.com/1"),
+            ("테스트", "https://example.com/feed/brunch.co.kr/1"),
             ("테스트", "https://blog.naver.com/someone/123"),
         ]:
-            blocked = replace(base, press=press, url=url)
-            self.assertFalse(keep_article(blocked, market, "전기차 배터리", CFG.settings, NOW), press)
+            with self.subTest(press=press, url=url):
+                blocked = replace(base, press=press, url=url)
+                self.assertFalse(keep_article(blocked, market, "전기차 배터리", CFG.settings, NOW))
 
     def test_emoji_removed_from_title(self):
         from newsbot.filters import clean_title
