@@ -11,7 +11,7 @@
   "2026-12-09T08:30",
   "2026-12-09T17:30"
  ],
- "saved_at": "2026-12-09T11:57:48.507685+00:00",
+ "saved_at": "2026-12-09T12:27:53.850898+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -193,6 +193,7 @@
   "5c9fc1d78c5fcdf6a9755cdb2107a2259b2189c9": "2026-12-09T06:39:47.430598+00:00",
   "5cad3315a5fc72353a00c7f6d1105e29d9481693": "2026-12-09T06:27:00.795465+00:00",
   "5dd3e32fc4bd29de00edf8c78f7542d686a8396c": "2026-12-07T03:21:16.157699+00:00",
+  "5de8dc5c764f05514f5103c036cf5eff92f8c438": "2026-12-09T12:27:53.850898+00:00",
   "5f583e68a9eb723cf943b07352535296f622b0c8": "2026-12-03T12:00:03.897480+00:00",
   "5f72bacfc753f05f3a53244e1efd7d50e11c3eef": "2026-12-08T23:56:14.941546+00:00",
   "5fa5e0c4630140b277a7e991b8aaf7e4d0908127": "2026-12-09T00:56:19.022347+00:00",
@@ -3042,6 +3043,24 @@
     "전기차보조금고민중인eu부품은인정하되완제품은배제전망"
    ],
    "url": "https://www.fnnews.com/news/202612091852507304"
+  },
+  {
+   "first_seen": "2026-12-09T12:27:53.850898+00:00",
+   "group": "core",
+   "id": "5de8dc5c764f05514f5103c036cf5eff92f8c438",
+   "outlets": [
+    "뉴스와"
+   ],
+   "posted_at": "2026-12-09T12:27:53.850898+00:00",
+   "press": "뉴스와",
+   "published": "2026-12-09T09:33:22+00:00",
+   "source": "google",
+   "status": "posted",
+   "title": "“차값은 가벼워져도 월 청구서는 남는다”…전기차 배터리 리스 40% 목표",
+   "titles_norm": [
+    "차값은가벼워져도월청구서는남는다전기차배터리리스40목표"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80VU5ZU3RuTVJUSlp3NFNCd3FOeDl0UUNHbWNqNlN1aXhmT3RKd0hFZXIxLUN3SUFzYlhNZVhkeUF2eXZzcE5oVmhpOUNSb0xZUGZrTEZmTWdUaEJWcG5Ubm9HbHByTzl2RmxaZ0FVSFpweklfM0RDZA?oc=5"
   }
  ],
  "version": 1
