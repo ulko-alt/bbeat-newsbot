@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 from newsbot.run import main
 from newsbot.sources import Article
@@ -125,9 +126,17 @@ class EndToEndTest(unittest.TestCase):
         self._state_with_digest_sent([])
         before = self.state_path.read_bytes()
         rec = Recorder()
-        self.assertEqual(self._run("dry-run", NOW, rec), 0)
+        with patch("newsbot.state.write_state", wraps=write_state) as write:
+            self.assertEqual(self._run("dry-run", NOW, rec), 0)
+        write.assert_not_called()
         self.assertEqual(rec.sent, [])
         self.assertEqual(self.state_path.read_bytes(), before)
+
+    def test_dry_run_does_not_create_missing_state_or_send(self):
+        rec = Recorder()
+        self.assertEqual(self._run("dry-run", NOW, rec), 0)
+        self.assertEqual(rec.sent, [])
+        self.assertFalse(self.state_path.exists())
 
     def test_seed_then_normal_posts_nothing(self):
         # 상태 파일이 없는 상태에서 시드
@@ -150,10 +159,14 @@ class EndToEndTest(unittest.TestCase):
         self.assertEqual(self._run("normal", NOW, rec2), 0)
         self.assertEqual(rec2.sent, [])
 
-    def test_normal_without_webhook_fails_cleanly(self):
-        argv = ["--mode", "normal", "--state", str(self.state_path), "--config", str(self.cfg_path)]
-        self.assertEqual(main(argv, env={}, fetch=fetch, now=NOW), 1)
-        self.assertFalse(self.state_path.exists())
+    def test_sending_modes_without_webhook_stop_without_posting(self):
+        for mode in ("normal", "test"):
+            with self.subTest(mode=mode), patch("newsbot.run.post_webhook") as post:
+                argv = ["--mode", mode, "--state", str(self.state_path), "--config", str(self.cfg_path)]
+                result = main(argv, env={}, fetch=fetch, send=None, now=NOW)
+                post.assert_not_called()
+                self.assertEqual(result, 1)
+                self.assertFalse(self.state_path.exists())
 
     def test_test_mode_sends_two_prefixed_messages_and_no_state(self):
         rec = Recorder()

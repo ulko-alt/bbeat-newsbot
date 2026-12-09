@@ -60,8 +60,26 @@ class NaverParseTest(unittest.TestCase):
         self.assertEqual(a.url, "https://n.news.naver.com/mnews/article/001/0001")
         self.assertEqual(a.press, "네이버뉴스")
 
+    def test_unmapped_original_link_uses_registered_domain_as_press(self):
+        url = "https://news.example.com/battery/1"
+        item = {"title": "배터리 구독 안내", "originallink": url, "pubDate": "Wed, 02 Dec 2026 00:05:00 GMT"}
+        article, = parse_naver_json({"items": [item]})
+        self.assertEqual(article.press, "example.com")
+
 
 class GoogleParseTest(unittest.TestCase):
+    def test_redirect_kept_and_unnamed_source_stays_blank(self):
+        link = "https://news.google.com/rss/articles/EXAMPLE"
+        rss = f"""<rss><channel><item>
+            <title>배터리 구독 안내</title>
+            <link>{link}</link>
+            <pubDate>Wed, 02 Dec 2026 00:05:00 GMT</pubDate>
+            <source url="https://news.example.com"/>
+        </item></channel></rss>"""
+        article, = parse_google_rss(rss.encode("utf-8"))
+        self.assertEqual(article.url, link)
+        self.assertEqual(article.press, "")
+
     def test_suffix_removed_press_from_source_and_utc_time(self):
         arts = parse_google_rss(GOOGLE_FIXTURE)
         a = arts[0]
