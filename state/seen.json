@@ -11,7 +11,7 @@
   "2026-12-09T08:30",
   "2026-12-09T17:30"
  ],
- "saved_at": "2026-12-09T12:57:58.056213+00:00",
+ "saved_at": "2026-12-09T22:20:03.723813+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -348,6 +348,7 @@
   "b6294b728992bca479cc89306312feae173d9e09": "2026-12-05T12:34:59.906665+00:00",
   "b645c22b6493f4fbd2a663169299291d12f143d4": "2026-12-09T10:27:43.517649+00:00",
   "b6e14b8f32c9d148eb87d955fbfa8ceb46849a64": "2026-12-04T16:54:15.265720+00:00",
+  "b705aeb79c431b315b49e16e32f3c208e1d7a004": "2026-12-09T22:20:03.723813+00:00",
   "b74531fe8e53ffba7015070c25fe0e02bdc8e90b": "2026-12-04T16:54:15.265720+00:00",
   "b7ca749d72c0a9f7ea4e01d8a38be722c5e4b3f0": "2026-12-09T01:56:24.716237+00:00",
   "b80b1aaa6465ee170d6375be797e695dcac7e4bf": "2026-12-09T01:56:24.716237+00:00",
@@ -3063,6 +3064,24 @@
     "차값은가벼워져도월청구서는남는다전기차배터리리스40목표"
    ],
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80VU5ZU3RuTVJUSlp3NFNCd3FOeDl0UUNHbWNqNlN1aXhmT3RKd0hFZXIxLUN3SUFzYlhNZVhkeUF2eXZzcE5oVmhpOUNSb0xZUGZrTEZmTWdUaEJWcG5Ubm9HbHByTzl2RmxaZ0FVSFpweklfM0RDZA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T22:20:03.723813+00:00",
+   "group": "core",
+   "id": "b705aeb79c431b315b49e16e32f3c208e1d7a004",
+   "outlets": [
+    "womaneconomy.co.kr"
+   ],
+   "posted_at": "2026-12-09T22:20:03.723813+00:00",
+   "press": "womaneconomy.co.kr",
+   "published": "2026-12-09T21:34:00+00:00",
+   "source": "naver",
+   "status": "posted",
+   "title": "할부보다 정말 나을까···전기차 '배터리 구독제' 득실 따져보니",
+   "titles_norm": [
+    "할부보다정말나을까전기차배터리구독제득실따져보니"
+   ],
+   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262135"
   }
  ],
  "version": 1
