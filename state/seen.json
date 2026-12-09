@@ -11,8 +11,9 @@
   "2026-12-08T17:30",
   "2026-12-09T08:30"
  ],
- "saved_at": "2026-12-09T03:26:35.107400+00:00",
+ "saved_at": "2026-12-09T03:56:40.508617+00:00",
  "seen_urls": {
+  "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
   "009e1ed5b1074a524dda17c00f0accf5fe0a09f0": "2026-12-02T08:23:39.088281+00:00",
   "00a3ca88a521232a21e6706f04264902d9908c37": "2026-12-06T12:32:48.202153+00:00",
@@ -371,6 +372,7 @@
   "8a0e6603bee8ed8747be77d06312a978445f3fdd": "2026-12-02T08:21:37.798970+00:00",
   "8a8ee4e6c72f6537ac85f496a2c96f168bd4958d": "2026-12-04T07:48:57.014421+00:00",
   "8abc2736110fbbf237aa1f25f410f234adf8b404": "2026-12-07T14:08:30.047136+00:00",
+  "8abe97be48557d492339f1ceb95933dac7d8084e": "2026-12-09T03:56:40.508617+00:00",
   "8ac76e7ebbe4aa4390d31a3ae2479c2349597689": "2026-12-03T12:00:03.897480+00:00",
   "8af91c3c1114e2f9610fbe004706ffdcafd08fde": "2026-12-03T12:00:03.897480+00:00",
   "8b7751c4ac0a1dc28c10d67a02f71cd60e252cfa": "2026-12-04T07:48:57.014421+00:00",
@@ -4241,7 +4243,8 @@
    "id": "3f14bb16272ce3c95722d570a984cca0434477aa",
    "outlets": [
     "헤드라인제주",
-    "headlinejeju.co.kr"
+    "headlinejeju.co.kr",
+    "삼다일보"
    ],
    "posted_at": null,
    "press": "headlinejeju.co.kr",
@@ -4250,9 +4253,28 @@
    "status": "queued",
    "title": "제주, 태양광·사용후 배터리로 '탄소중립 농업' 본격화",
    "titles_norm": [
-    "제주태양광사용후배터리로탄소중립농업본격화"
+    "제주태양광사용후배터리로탄소중립농업본격화",
+    "제주파파야농가태양광사용후배터리로탄소중립농업구현"
    ],
    "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603528"
+  },
+  {
+   "first_seen": "2026-12-09T03:56:40.508617+00:00",
+   "group": "market",
+   "id": "8abe97be48557d492339f1ceb95933dac7d8084e",
+   "outlets": [
+    "인사이트에너지뉴스"
+   ],
+   "posted_at": null,
+   "press": "인사이트에너지뉴스",
+   "published": "2026-12-09T01:19:08+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "정부, 사용후 배터리 등 신산업분야 규제 정비",
+   "titles_norm": [
+    "정부사용후배터리등신산업분야규제정비"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Va1dzVm5xWldRLWtONG1iVXFPeVdHaF9leEJHejIwbTVZdTB4SUhuWU52SF9XblpfUndGajlURVZULUNYbDhXejVIZWVsLWZBWnh1YjNmbUl6Ukd6bl9PQjdNUU1RbEnSAWtBVV95cUxNOExDaEMtVFVES1RIdmYtR1REZ0s4S21jZy1Yd19XbURTTzVHV25ETWR6SVZyS2RGbWwyLUN6aUp0aUNCdVdQS1pENzFwQV9qSEF6S3o1TFZHcDM5VEFsbTJzUWh4Qkpkd3QwMA?oc=5"
   }
  ],
  "version": 1
