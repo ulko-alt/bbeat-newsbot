@@ -11,7 +11,7 @@
   "2026-12-09T17:30",
   "2026-12-10T08:30"
  ],
- "saved_at": "2026-12-10T05:59:33.533963+00:00",
+ "saved_at": "2026-12-10T06:59:39.573574+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -366,6 +366,7 @@
   "ad5f35ed43bf05d226d7fc2943e1a03629ff38ad": "2026-12-05T20:51:57.782649+00:00",
   "ad918d40541b93b4d3db60acba166a9bb3bbdd5a": "2026-12-03T12:00:03.897480+00:00",
   "ad9fdd262e4e890b95f64940bf57ac2e4c17dd0d": "2026-12-04T16:54:15.265720+00:00",
+  "addaa2f0014bb13d3349192a040208ea25f38ec6": "2026-12-10T06:59:39.573574+00:00",
   "ae20fa38401592aa8d296a2b75364381f40310b6": "2026-12-09T01:56:24.716237+00:00",
   "aee616dcecaa6c39ebf1f2e112b6f18befabc108": "2026-12-07T14:08:30.047136+00:00",
   "b0259bc28935f9819c563b9f977bfd16196b7ff1": "2026-12-06T12:32:48.202153+00:00",
@@ -469,6 +470,7 @@
   "e4abd9cd29d0e8242687c4fbb6f6fe263ef13a29": "2026-12-07T14:08:30.047136+00:00",
   "e6b9fc6da6a0a65f0b1391c250f6e900991524fe": "2026-12-06T12:32:48.202153+00:00",
   "e6c3c736932fc2b261c48d6629d0478274fd4ed8": "2026-12-05T12:34:59.906665+00:00",
+  "e72a7dd82405f11bd78cd60b41542a86df4eef0d": "2026-12-10T06:59:39.573574+00:00",
   "e73acdd243346abe513d06008e8b2a26193acc2c": "2026-12-09T06:27:00.795465+00:00",
   "e82a69cdb0fea51cb0b3922cdddefe147642d0d6": "2026-12-03T12:00:03.897480+00:00",
   "e898f5d4242e25e43910ea30ad698291801e82f4": "2026-12-07T14:08:30.047136+00:00",
@@ -3359,7 +3361,8 @@
    "group": "market",
    "id": "c26fb20af863fff6d51c1ac48f2b8c73ece8fa09",
    "outlets": [
-    "뉴시스"
+    "뉴시스",
+    "스페셜경제"
    ],
    "posted_at": null,
    "press": "뉴시스",
@@ -3368,7 +3371,8 @@
    "status": "queued",
    "title": "中, 전기차 배터리 안전 규정 강화에…\"전고체 기술 가속화\" 전망",
    "titles_norm": [
-    "전기차배터리안전규정강화에전고체기술가속화전망"
+    "전기차배터리안전규정강화에전고체기술가속화전망",
+    "중국전기차안전기준강화전고체배터리개발촉진"
    ],
    "url": "https://www.newsis.com/view/NISX20261210_0003903476"
   },
@@ -3389,6 +3393,24 @@
     "36초면전기차충전끝100c전기차배터리나왔다"
    ],
    "url": "https://zdnet.co.kr/view/?no=20261210132345"
+  },
+  {
+   "first_seen": "2026-12-10T06:59:39.573574+00:00",
+   "group": "market",
+   "id": "e72a7dd82405f11bd78cd60b41542a86df4eef0d",
+   "outlets": [
+    "Highmotor"
+   ],
+   "posted_at": null,
+   "press": "Highmotor",
+   "published": "2026-12-09T07:42:38+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "2026년 전기차의 신뢰성 데이터 읽는 법: 실제 고장, 배터리 이력, 그리고 현재 연구의 한계",
+   "titles_norm": [
+    "2026년전기차의신뢰성데이터읽는법실제고장배터리이력그리고현재연구의한계"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNMTJrMWQ0TE14Z2xYRE9fZ0NsMEJmbFpoNUw3TnJhcl9GWjhBY2hxeW12VHpxYVdMUEp2NnRjUm03cEVCdkxhWnB5cFNlWWhWZ3NzakhBMVgxQUY0akEtN0JWWmNrdnBZY1JnR1U5NVIyMzFxSjBUaTZpNFJ6ZXlVVzFlalVFTk1HVE9kcy1lZjdCRmt6N2dUZ3JvMEh0Zkt6ckZwSU9Jb3JBYlJMMzd3NWI4MTdiNVptX2FnY2xmNzlIalZPdDd5WUlKX25ValoyZlJKa1gwWVVfd3JVZUFZeVROeHFSTGFxY1JRUXdvLXo5R3ZZMVEyY1Nvd2puZ3V6SmN2RS1IM0hhNk1XVGlMRlhaZ19aaGQ4MEFDMkpNMzRPZG4yd2s5QnN1RHMzcDZTelBzS285ZXV2VHNXeWRqTzFVTURRNWNMdnc?oc=5"
   }
  ],
  "version": 1
