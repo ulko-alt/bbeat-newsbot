@@ -11,7 +11,7 @@
   "2026-12-09T17:30",
   "2026-12-10T08:30"
  ],
- "saved_at": "2026-12-10T01:59:00.544155+00:00",
+ "saved_at": "2026-12-10T02:29:04.387696+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -72,6 +72,7 @@
   "19aa49118b9a5cc4579e01fe4777ac0a496b0edb": "2026-12-03T12:00:03.897480+00:00",
   "19ce8870ae1e7bf78d6b62b7c8b46a769d13af45": "2026-12-05T03:34:27.276711+00:00",
   "19f191a25c0a3aefbae10d08ecf520ed8ee3a988": "2026-12-04T16:54:15.265720+00:00",
+  "1a9d5c88a7977173b280334f72296b2d8f3a73e3": "2026-12-10T02:29:04.387696+00:00",
   "1b5cf70e3b1373e5417a61a61eb7b79ae45c3f79": "2026-12-09T03:26:35.107400+00:00",
   "1b7e65e56ce4eb38ea63c520f56aead484cd8843": "2026-12-04T07:48:57.014421+00:00",
   "1bf0e960346fd779d3eea0d4cd35fc5cbe3ef2ab": "2026-12-06T12:32:48.202153+00:00",
@@ -115,6 +116,7 @@
   "2bae6d71e53071dfe56f7ed884279b28d946703a": "2026-12-06T12:32:48.202153+00:00",
   "2cafeeb9e0f045a9d4aa31ad394090b0b60ef501": "2026-12-08T14:55:52.576230+00:00",
   "2cb9df05e2531218e28431c63fa1b194cdac0353": "2026-12-05T20:51:57.782649+00:00",
+  "2d726b33f9da4cb3a8a4b955f71012dbf47acf30": "2026-12-10T02:29:04.387696+00:00",
   "2ebec85b6f83034df88c988ab4c0730eba3d463a": "2026-12-03T12:00:03.897480+00:00",
   "2fadb40d788e679e42453a83cec3dd30c7a2b506": "2026-12-04T07:48:57.014421+00:00",
   "2fdfd750184e40ca8b89b473803c09d45cc5c288": "2026-12-09T08:27:18.543980+00:00",
@@ -3226,6 +3228,42 @@
     "36초만에완충중국eve레이싱용전기차배터리공개"
    ],
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iQXRXQmM2bXJjREZLTDUybzAwOFZ3dDl0aUpxME02UUhjZkFESkdDMkItNVVURFhUemw2TjlUeHlUYXNWUUdzQm1KTnBqVXR0Nk5POVczaGtocDNIalNHaThzSld5YTdXbXdzVUhOVGgzNnc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-10T02:29:04.387696+00:00",
+   "group": "policy",
+   "id": "1a9d5c88a7977173b280334f72296b2d8f3a73e3",
+   "outlets": [
+    "경기일보"
+   ],
+   "posted_at": null,
+   "press": "경기일보",
+   "published": "2026-12-10T02:05:26+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "부천시, 전기차 보조금 국비 163억원 반납…시민 혜택 걷어찬 ‘안일한 행정’",
+   "titles_norm": [
+    "부천시전기차보조금국비163억원반납시민혜택걷어찬안일한행정"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NVhyTlUxUWdTdEtrYThTNmUtcnY1S2FkQUdNa0ZvNk9IYVllYWloLThROXctcjJjTlJPZ1djVVNSZVltbXMwcFFxdWNDN0FTLVJuZHQ1N181NGM?oc=5"
+  },
+  {
+   "first_seen": "2026-12-10T02:29:04.387696+00:00",
+   "group": "market",
+   "id": "2d726b33f9da4cb3a8a4b955f71012dbf47acf30",
+   "outlets": [
+    "job-post.co.kr"
+   ],
+   "posted_at": null,
+   "press": "job-post.co.kr",
+   "published": "2026-12-10T02:28:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "LG에너지솔루션, 일본 전기차 배터리 영업·마케팅 신입 채용",
+   "titles_norm": [
+    "lg에너지솔루션일본전기차배터리영업마케팅신입채용"
+   ],
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244320"
   }
  ],
  "version": 1
