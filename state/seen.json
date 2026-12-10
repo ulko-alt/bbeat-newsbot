@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-05T17:30",
   "2026-12-06T08:30",
   "2026-12-06T17:30",
   "2026-12-07T08:30",
@@ -9,9 +8,10 @@
   "2026-12-08T17:30",
   "2026-12-09T08:30",
   "2026-12-09T17:30",
-  "2026-12-10T08:30"
+  "2026-12-10T08:30",
+  "2026-12-10T17:30"
  ],
- "saved_at": "2026-12-10T07:59:59.559251+00:00",
+ "saved_at": "2026-12-10T08:30:11.704604+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -237,6 +237,7 @@
   "6944f0eb09ccfbbeb6fd5a35513086eb04c14b31": "2026-12-08T14:55:52.576230+00:00",
   "695e7dcc1d06dd01d7964ac2b7f4bee97ec8d519": "2026-12-06T03:10:04.759961+00:00",
   "6984daf3d9e9f99740ab3da08419a5855aa73afc": "2026-12-06T12:32:48.202153+00:00",
+  "69ba25929e20974993f628ace0b6377c0585df32": "2026-12-10T08:30:11.704604+00:00",
   "6a69cc22e300f2b23abe8165b6927f6fcdbb44cc": "2026-12-06T12:32:48.202153+00:00",
   "6a6d6fb04662af52a15e6fab5d85b46309ce6985": "2026-12-07T14:08:30.047136+00:00",
   "6a7700ec50cceb093ba6d574db356b75955a1210": "2026-12-08T22:56:02.755179+00:00",
@@ -434,6 +435,7 @@
   "ca75ee7681ab5be2aade6dee7ebbfeacc4dc9350": "2026-12-05T12:34:59.906665+00:00",
   "cb010b3d55d5d87e5396307d5619fa76634121a6": "2026-12-09T07:27:08.882026+00:00",
   "cb570b997eda990247858ce130c0496b4b2ba9bf": "2026-12-09T06:57:06.017941+00:00",
+  "cc4011085e54458eca55af8e47323efd3b92555f": "2026-12-10T08:30:11.704604+00:00",
   "cd306cde8a7853ec403a326064690c4724487b66": "2026-12-04T07:48:57.014421+00:00",
   "cd461f3481159aa1c149afaa1c61dd48b30e514d": "2026-12-09T02:56:32.117571+00:00",
   "cdbab7d43c621adb54dc137a485c2cc0c5a5f602": "2026-12-09T02:56:32.117571+00:00",
@@ -2663,7 +2665,8 @@
     "에너지플랫폼뉴스",
     "weeklytrade.co.kr",
     "Traders Union",
-    "지디넷코리아"
+    "지디넷코리아",
+    "paxetv.com"
    ],
    "posted_at": null,
    "press": "데일리안",
@@ -2679,7 +2682,8 @@
     "eu배터리여권의무화앞두고제조이력탄소발자국대응논의",
     "eu배터리여권시행앞두고현지규제책임자와소통",
     "산업통상부eu배터리여권시행앞두고규제협의확대",
-    "한유럽eu배터리여권시행앞두고머리맞댔다"
+    "한유럽eu배터리여권시행앞두고머리맞댔다",
+    "eu배터리여권의무화임박배터리산업협회유럽전문가와대응논"
    ],
    "url": "https://www.dailian.co.kr/news/view/1724686/?sc=Naver"
   },
@@ -3210,7 +3214,7 @@
    "press": "조선일보",
    "published": "2026-12-10T00:52:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 이상 징후 감지한다…수원대, 전기차 배터리 이상 예측 기술 공...",
    "titles_norm": [
     "전기차이상징후감지한다수원대전기차배터리이상예측기술공",
@@ -3249,7 +3253,7 @@
    "press": "joongangenews.com",
    "published": "2026-12-10T01:24:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "정부, 반도체·배터리·전기차 생산세액공제 추진…내년 1월 지원 기준 ...",
    "titles_norm": [
     "정부반도체배터리전기차생산세액공제추진내년1월지원기준공개",
@@ -3268,7 +3272,7 @@
    "press": "디지털투데이",
    "published": "2026-12-10T01:36:36+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "36초 만에 완충?…중국 EVE, 레이싱용 전기차 배터리 공개",
    "titles_norm": [
     "36초만에완충중국eve레이싱용전기차배터리공개"
@@ -3286,7 +3290,7 @@
    "press": "경기일보",
    "published": "2026-12-10T02:05:26+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "부천시, 전기차 보조금 국비 163억원 반납…시민 혜택 걷어찬 ‘안일한 행정’",
    "titles_norm": [
     "부천시전기차보조금국비163억원반납시민혜택걷어찬안일한행정"
@@ -3305,7 +3309,7 @@
    "press": "job-post.co.kr",
    "published": "2026-12-10T02:28:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "LG에너지솔루션, 일본 전기차 배터리 영업·마케팅 신입 채용",
    "titles_norm": [
     "lg에너지솔루션일본전기차배터리영업마케팅신입채용"
@@ -3323,7 +3327,7 @@
    "press": "파이낸셜뉴스",
    "published": "2026-12-10T02:33:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "인도네시아 세 번째 전기차 배터리 공장 가동…중국 등서 6억7000만달러...",
    "titles_norm": [
     "인도네시아세번째전기차배터리공장가동중국등서6억7000만달러초기투자",
@@ -3342,7 +3346,7 @@
    "press": "VOI.ID",
    "published": "2026-12-10T02:42:40+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "프라보우 대통령, 카라와그 전기차 배터리 공장 시설 검토",
    "titles_norm": [
     "프라보우대통령카라와그전기차배터리공장시설검토"
@@ -3360,7 +3364,7 @@
    "press": "데일리안",
    "published": "2026-12-10T03:34:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
    "titles_norm": [
     "현대차byd배터리까지뜯어본다정의선의전기차승부수"
@@ -3379,7 +3383,7 @@
    "press": "뉴시스",
    "published": "2026-12-10T03:41:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "中, 전기차 배터리 안전 규정 강화에…\"전고체 기술 가속화\" 전망",
    "titles_norm": [
     "전기차배터리안전규정강화에전고체기술가속화전망",
@@ -3398,7 +3402,7 @@
    "press": "지디넷코리아",
    "published": "2026-12-10T05:01:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "\"36초면 전기차 충전 끝\"…100C 전기차 배터리 나왔다",
    "titles_norm": [
     "36초면전기차충전끝100c전기차배터리나왔다"
@@ -3416,12 +3420,30 @@
    "press": "Highmotor",
    "published": "2026-12-09T07:42:38+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "2026년 전기차의 신뢰성 데이터 읽는 법: 실제 고장, 배터리 이력, 그리고 현재 연구의 한계",
    "titles_norm": [
     "2026년전기차의신뢰성데이터읽는법실제고장배터리이력그리고현재연구의한계"
    ],
    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNMTJrMWQ0TE14Z2xYRE9fZ0NsMEJmbFpoNUw3TnJhcl9GWjhBY2hxeW12VHpxYVdMUEp2NnRjUm03cEVCdkxhWnB5cFNlWWhWZ3NzakhBMVgxQUY0akEtN0JWWmNrdnBZY1JnR1U5NVIyMzFxSjBUaTZpNFJ6ZXlVVzFlalVFTk1HVE9kcy1lZjdCRmt6N2dUZ3JvMEh0Zkt6ckZwSU9Jb3JBYlJMMzd3NWI4MTdiNVptX2FnY2xmNzlIalZPdDd5WUlKX25ValoyZlJKa1gwWVVfd3JVZUFZeVROeHFSTGFxY1JRUXdvLXo5R3ZZMVEyY1Nvd2puZ3V6SmN2RS1IM0hhNk1XVGlMRlhaZ19aaGQ4MEFDMkpNMzRPZG4yd2s5QnN1RHMzcDZTelBzS285ZXV2VHNXeWRqTzFVTURRNWNMdnc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-10T08:30:11.704604+00:00",
+   "group": "policy",
+   "id": "69ba25929e20974993f628ace0b6377c0585df32",
+   "outlets": [
+    "jejusori.net"
+   ],
+   "posted_at": null,
+   "press": "jejusori.net",
+   "published": "2026-12-10T08:06:00+00:00",
+   "source": "naver",
+   "status": "digested",
+   "title": "위성곤 지사 \"전기차 구매 보조금 정부 지원 확대\" 요청",
+   "titles_norm": [
+    "위성곤지사전기차구매보조금정부지원확대요청"
+   ],
+   "url": "https://www.jejusori.net/news/articleView.html?idxno=509183"
   }
  ],
  "version": 1
