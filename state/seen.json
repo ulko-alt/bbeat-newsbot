@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-07T08:30",
   "2026-12-07T17:30",
   "2026-12-08T08:30",
   "2026-12-08T17:30",
@@ -9,9 +8,10 @@
   "2026-12-10T08:30",
   "2026-12-10T17:30",
   "2026-12-11T08:30",
-  "2026-12-11T17:30"
+  "2026-12-11T17:30",
+  "2026-12-12T08:30"
  ],
- "saved_at": "2026-12-11T22:03:25.357899+00:00",
+ "saved_at": "2026-12-11T23:33:34.132266+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -458,6 +458,7 @@
   "eac9c00e03d71800e2e5631a8e6a57f361115e0f": "2026-12-08T22:25:56.341678+00:00",
   "eb3ced30e7e17e3f32aba65b1c93f7ae3950dc50": "2026-12-08T22:25:56.341678+00:00",
   "ebce3ede34e19e09e0fe94bfb12623d4819533e0": "2026-12-11T02:31:39.468450+00:00",
+  "ee74bc0ea4c2ccac5e88c36d29884051ea5343b5": "2026-12-11T23:33:34.132266+00:00",
   "eebf60145e95e5701933e4784ed96ef82644c060": "2026-12-09T08:27:18.543980+00:00",
   "eecdd132d969e1e5914bf08fb049483aec101745": "2026-12-08T23:56:14.941546+00:00",
   "eed28a617c99b319a8450c03d8e9e89e79c90dcf": "2026-12-11T02:31:39.468450+00:00",
@@ -3114,7 +3115,7 @@
    "press": "브런치",
    "published": "2026-12-11T09:02:15+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "09화 미국 전기차 수요 둔화와 배터리 합작 정리",
    "titles_norm": [
     "09화미국전기차수요둔화와배터리합작정리"
@@ -3132,7 +3133,7 @@
    "press": "이택스뉴스",
    "published": "2026-12-11T02:00:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "[정책돋보기] 사용후 배터리 원료재생업, 제조업 분류 검토",
    "titles_norm": [
     "사용후배터리원료재생업제조업분류검토"
@@ -3150,7 +3151,7 @@
    "press": "래디언스리포트",
    "published": "2026-12-11T03:00:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "자동차 보증수리 기간은 투싼 하이브리드 배터리가 10년·20만km로 가장 길다",
    "titles_norm": [
     "자동차보증수리기간은투싼하이브리드배터리가10년20만km로가장길다"
@@ -3168,12 +3169,30 @@
    "press": "K-EnterTech Hub",
    "published": "2026-12-11T16:39:42+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상",
    "titles_norm": [
     "디밀리언사용후배터리해체셀판정로봇baton으로ces혁신상"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYzZObGU5Vng2VElGaHB0RVhuWVJLRHR3TS16ZmlzdE4ybHQ5dlJZZDZhY3VGcmpvbnc4Q3pjcjd6anNjYmpyUVlERzM5Y1U2VXpEWGpsSnVsT1I3X3c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-11T23:33:34.132266+00:00",
+   "group": "safety",
+   "id": "ee74bc0ea4c2ccac5e88c36d29884051ea5343b5",
+   "outlets": [
+    "gpkorea.com"
+   ],
+   "posted_at": null,
+   "press": "gpkorea.com",
+   "published": "2026-12-11T23:26:00+00:00",
+   "source": "naver",
+   "status": "digested",
+   "title": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
+   "titles_norm": [
+    "포터봉고전기차5만대리콜생계형트럭의숨은운휴비용"
+   ],
+   "url": "https://www.gpkorea.com/news/articleView.html?idxno=149522"
   }
  ],
  "version": 1
