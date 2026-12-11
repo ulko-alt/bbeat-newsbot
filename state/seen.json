@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-06T17:30",
   "2026-12-07T08:30",
   "2026-12-07T17:30",
   "2026-12-08T08:30",
@@ -9,9 +8,10 @@
   "2026-12-09T17:30",
   "2026-12-10T08:30",
   "2026-12-10T17:30",
-  "2026-12-11T08:30"
+  "2026-12-11T08:30",
+  "2026-12-11T17:30"
  ],
- "saved_at": "2026-12-11T08:02:27.178549+00:00",
+ "saved_at": "2026-12-11T08:32:32.423539+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -2968,7 +2968,7 @@
    "press": "newsprime.co.kr",
    "published": "2026-12-10T23:50:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "채비, 완속 충전사업 성장 '목표치 상회'…내년 전기차 보조금 대폭 확...",
    "titles_norm": [
     "채비완속충전사업성장목표치상회내년전기차보조금대폭확"
@@ -2994,7 +2994,7 @@
    "press": "dealsite.co.kr",
    "published": "2026-12-11T00:18:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하",
    "titles_norm": [
     "시노펙스전기차배터리용fpcb모듈첫양산출하",
@@ -3026,7 +3026,7 @@
    "press": "bizwork.co.kr",
    "published": "2026-12-11T00:34:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "TS, 전기차 배터리 화재 감지·경고·진압 절차 시연",
    "titles_norm": [
     "ts전기차배터리화재감지경고진압절차시연",
@@ -3054,7 +3054,7 @@
    "press": "fpn119.co.kr",
    "published": "2026-12-11T01:08:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "양평소방서, 전기차 화재대응 2차 교육ㆍ훈련",
    "titles_norm": [
     "양평소방서전기차화재대응2차교육ㆍ훈련",
@@ -3073,7 +3073,7 @@
    "press": "FPN-소방방재신문",
    "published": "2026-12-10T07:36:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "5년간 친환경차 화재 380건… 절반 이상이 전기차 :FPN Daily",
    "titles_norm": [
     "5년간친환경차화재380건절반이상이전기차fpndaily"
@@ -3091,7 +3091,7 @@
    "press": "모터매거진",
    "published": "2026-12-10T23:04:18+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "BMW는 왜 6세대 전기차 배터리 팩을 통째로 CT에 넣나",
    "titles_norm": [
     "bmw는왜6세대전기차배터리팩을통째로ct에넣나"
@@ -3109,7 +3109,7 @@
    "press": "the-biz.co.kr",
    "published": "2026-12-11T02:06:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 배터리 화재 확산 막는다… TS, 조기 진압 기술 실증",
    "titles_norm": [
     "전기차배터리화재확산막는다ts조기진압기술실증"
@@ -3130,7 +3130,7 @@
    "press": "ttlnews.com",
    "published": "2026-12-11T02:20:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "국립한국교통대 전기차 배터리 연구팀, 산업부 장관상 수상...2년 연속 ...",
    "titles_norm": [
     "국립한국교통대전기차배터리연구팀산업부장관상수상2년연속",
@@ -3150,7 +3150,7 @@
    "press": "elec4",
    "published": "2026-12-11T05:18:57+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "1~10월 전기차 배터리 전해액 적재량 146만 5000톤…25.0% 증가",
    "titles_norm": [
     "110월전기차배터리전해액적재량146만5000톤250증가"
@@ -3169,7 +3169,7 @@
    "press": "4th.kr",
    "published": "2026-12-11T07:54:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "사용후 배터리의 변신..로봇·전동장비 전력원으로",
    "titles_norm": [
     "사용후배터리의변신로봇전동장비전력원으로"
