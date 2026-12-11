@@ -11,7 +11,7 @@
   "2026-12-11T08:30",
   "2026-12-11T17:30"
  ],
- "saved_at": "2026-12-11T10:02:43.998850+00:00",
+ "saved_at": "2026-12-11T10:32:50.652078+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -325,6 +325,7 @@
   "991c81294314d59dfc9c4d144e549626956cf59f": "2026-12-10T01:59:00.544155+00:00",
   "99a84c7d5a3e7361332805db349e55cc78eb4bd0": "2026-12-08T03:45:31.413727+00:00",
   "99e11fca423862a57b2275ac6836238c90607686": "2026-12-09T04:56:49.149909+00:00",
+  "9a210f07e20c331db929cfb7845825723b05c00d": "2026-12-11T10:32:50.652078+00:00",
   "9a2c4465ba6ec50d5ab355d83683e27ebee5dcad": "2026-12-06T03:10:04.759961+00:00",
   "9a69b0d72995e40932dc3c9168a655d328afbfa8": "2026-12-11T09:32:40.462744+00:00",
   "9bacbbae917f1c7de1abc68ef178b47cae224d03": "2026-12-04T16:54:15.265720+00:00",
@@ -332,6 +333,7 @@
   "9e548775e7d556e2a22305c5023ebd868a50da79": "2026-12-05T12:34:59.906665+00:00",
   "9e91d4d995e9cb633aff1d55ad423717ccf8f4ce": "2026-12-10T05:59:33.533963+00:00",
   "a0b9c912b544f9679c88704d00cc99e871971a0f": "2026-12-10T02:59:09.405547+00:00",
+  "a0b9f6447863dfbfe9704d40945ae7d9223a8120": "2026-12-11T10:32:50.652078+00:00",
   "a1fe6f8f9f1835cf3d7bbfd44efcb3bf5925458d": "2026-12-06T12:32:48.202153+00:00",
   "a20206c7b9c7dbf4acba4cc6821aa90b63901b3d": "2026-12-09T00:56:19.022347+00:00",
   "a450f910cd898d35bf828023d6e2dd07138c27f2": "2026-12-06T12:32:48.202153+00:00",
@@ -492,6 +494,7 @@
   "fac7360ded3dbf59489fccbd73c8a79892118e88": "2026-12-10T22:31:07.013029+00:00",
   "fafd4156c718048e0e6a23cb984530395cb853cd": "2026-12-05T12:34:59.906665+00:00",
   "fbcdd22e1defd7979738f421e11a925009a6ad41": "2026-12-06T03:10:04.759961+00:00",
+  "fbe6ea6bfce3588e291110b78a669e82dc09d246": "2026-12-11T10:32:50.652078+00:00",
   "fc8a7dd8fec895223e70f4fc2e0ba8d9c065dfcf": "2026-12-07T14:08:30.047136+00:00",
   "fd71a9ab7343895ea2b24d1abdce0493856ba381": "2026-12-08T22:25:56.341678+00:00"
  },
@@ -3032,7 +3035,8 @@
     "ikld.kr",
     "BBS",
     "bbsi.co.kr",
-    "ntoday.co.kr"
+    "ntoday.co.kr",
+    "투데이신문"
    ],
    "posted_at": null,
    "press": "bizwork.co.kr",
@@ -3208,6 +3212,24 @@
     "09화미국전기차수요둔화와배터리합작정리"
    ],
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BMFBRRWxHRjNfbC0tbHpRbE9Id0N3UmkxSjQ5SFB2N2NNQlhrR2J4RlR1VG1feWFuSGR6Wmp5SnJJUnpmLWFiQWVFTXpmQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-11T10:32:50.652078+00:00",
+   "group": "market",
+   "id": "fbe6ea6bfce3588e291110b78a669e82dc09d246",
+   "outlets": [
+    "이택스뉴스"
+   ],
+   "posted_at": null,
+   "press": "이택스뉴스",
+   "published": "2026-12-11T02:00:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[정책돋보기] 사용후 배터리 원료재생업, 제조업 분류 검토",
+   "titles_norm": [
+    "사용후배터리원료재생업제조업분류검토"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15YlhWU25XVFZIX1JWd29paGMwSjJwX3FocUpfbngweUtkaHRqdXI4WmJfUDJibW9wR0haUEZSRnJGV2xIVkhBNHllbF9NTmo4OWpDS2FtR1ltQVNMY0M5U2xqZ0VKemQ0RGc?oc=5"
   }
  ],
  "version": 1
