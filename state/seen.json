@@ -11,7 +11,7 @@
   "2026-12-11T08:30",
   "2026-12-11T17:30"
  ],
- "saved_at": "2026-12-11T21:20:58.142579+00:00",
+ "saved_at": "2026-12-11T22:03:25.357899+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -350,6 +350,7 @@
   "ad5f35ed43bf05d226d7fc2943e1a03629ff38ad": "2026-12-05T20:51:57.782649+00:00",
   "addaa2f0014bb13d3349192a040208ea25f38ec6": "2026-12-10T06:59:39.573574+00:00",
   "ae20fa38401592aa8d296a2b75364381f40310b6": "2026-12-09T01:56:24.716237+00:00",
+  "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
   "aee616dcecaa6c39ebf1f2e112b6f18befabc108": "2026-12-07T14:08:30.047136+00:00",
   "b0259bc28935f9819c563b9f977bfd16196b7ff1": "2026-12-06T12:32:48.202153+00:00",
   "b04ad3094a2d9b93d27f65e44adb1df955a87370": "2026-12-07T14:08:30.047136+00:00",
@@ -3155,6 +3156,24 @@
     "자동차보증수리기간은투싼하이브리드배터리가10년20만km로가장길다"
    ],
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UUjRQLVBuNlFBMEhQLTYtUjFSb2tWS2lmNXZWQWdNUTdzUTRvaHo5RDk0SjJTZkVBZEJ3NzUycEhZcVZtLXR6Tk40XzFSV2hPSk9icmhoTVJ5ZzdfMmFPQ3I2eDhSTFNodFVDQWRRV3kzZE500gF0QVVfeXFMTVRSNFAtUG42UUEwSFAtNi1SMVJva1ZLaWY1dlZBZ01RN3NRNG9oejlEOTRKMlNmRUFkQnc3NTJwSFlxVm0tdHpOTjRfMVJXaE9KT2JyaGhNUnlnN18yYU9DcjZ4OFJMU2h0VUNBZFFXeTNkTnQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-11T22:03:25.357899+00:00",
+   "group": "market",
+   "id": "ae22ba485cc5482af4af7cb41707267e2631562f",
+   "outlets": [
+    "K-EnterTech Hub"
+   ],
+   "posted_at": null,
+   "press": "K-EnterTech Hub",
+   "published": "2026-12-11T16:39:42+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상",
+   "titles_norm": [
+    "디밀리언사용후배터리해체셀판정로봇baton으로ces혁신상"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYzZObGU5Vng2VElGaHB0RVhuWVJLRHR3TS16ZmlzdE4ybHQ5dlJZZDZhY3VGcmpvbnc4Q3pjcjd6anNjYmpyUVlERzM5Y1U2VXpEWGpsSnVsT1I3X3c?oc=5"
   }
  ],
  "version": 1
