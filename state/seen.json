@@ -11,7 +11,7 @@
   "2026-12-12T08:30",
   "2026-12-12T17:30"
  ],
- "saved_at": "2026-12-12T12:35:11.499280+00:00",
+ "saved_at": "2026-12-12T13:35:21.556951+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -344,6 +344,7 @@
   "ae20fa38401592aa8d296a2b75364381f40310b6": "2026-12-09T01:56:24.716237+00:00",
   "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
   "aee616dcecaa6c39ebf1f2e112b6f18befabc108": "2026-12-07T14:08:30.047136+00:00",
+  "afeddecf37146f41bab349e084258f0d03a9cd0c": "2026-12-12T13:35:21.556951+00:00",
   "b0259bc28935f9819c563b9f977bfd16196b7ff1": "2026-12-06T12:32:48.202153+00:00",
   "b04ad3094a2d9b93d27f65e44adb1df955a87370": "2026-12-07T14:08:30.047136+00:00",
   "b0820094a9cace87c7810255f535ee5b2784fe3f": "2026-12-08T03:45:31.413727+00:00",
@@ -3112,6 +3113,24 @@
     "현대차아이오닉5배터리결함에외장부품오조립의혹까지품질관리도마"
    ],
    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T13:35:21.556951+00:00",
+   "group": "market",
+   "id": "afeddecf37146f41bab349e084258f0d03a9cd0c",
+   "outlets": [
+    "데일리환경"
+   ],
+   "posted_at": null,
+   "press": "데일리환경",
+   "published": "2026-12-12T10:20:19+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "친환경 전기차 뒤 불편한 이면… 배터리의 시작과 끝",
+   "titles_norm": [
+    "친환경전기차뒤불편한이면배터리의시작과끝"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU1l0MElrTDYxZlJEWmp4eXd2TzMyeFV6a0Zpdmo1QnFCYy1SWVI1YTQtUGFQNk1iNFZuM09PZ2RNSEVCSHVUTmZKNllIM0puRDNBX2pqN3BRdmhoUTZHNEtScw?oc=5"
   }
  ],
  "version": 1
