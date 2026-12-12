@@ -11,7 +11,7 @@
   "2026-12-11T17:30",
   "2026-12-12T08:30"
  ],
- "saved_at": "2026-12-12T03:04:01.722147+00:00",
+ "saved_at": "2026-12-12T03:34:05.811254+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -71,6 +71,7 @@
   "19a37a7105d4d6d54f1bec1a49c2ea37ed6a157d": "2026-12-11T02:31:39.468450+00:00",
   "19ce8870ae1e7bf78d6b62b7c8b46a769d13af45": "2026-12-05T03:34:27.276711+00:00",
   "1a9d5c88a7977173b280334f72296b2d8f3a73e3": "2026-12-10T02:29:04.387696+00:00",
+  "1b17b0de19f3e6cd55b25893819793a0ce2baaac": "2026-12-12T03:34:05.811254+00:00",
   "1b5cf70e3b1373e5417a61a61eb7b79ae45c3f79": "2026-12-09T03:26:35.107400+00:00",
   "1bf0e960346fd779d3eea0d4cd35fc5cbe3ef2ab": "2026-12-06T12:32:48.202153+00:00",
   "1cfc848683bf1e12b2671eaee08b3854189ebb1a": "2026-12-09T12:57:58.056213+00:00",
@@ -3263,6 +3264,24 @@
     "루시드전기차2만7826대리콜조수석에어백결함"
    ],
    "url": "https://www.radiokorea.com/news/article.php?uid=512427"
+  },
+  {
+   "first_seen": "2026-12-12T03:34:05.811254+00:00",
+   "group": "safety",
+   "id": "1b17b0de19f3e6cd55b25893819793a0ce2baaac",
+   "outlets": [
+    "뉴스필드"
+   ],
+   "posted_at": null,
+   "press": "뉴스필드",
+   "published": "2026-12-12T02:51:42+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "현대차 아이오닉5, 배터리 결함에 외장 부품 오조립 의혹까지…품질관리 도마",
+   "titles_norm": [
+    "현대차아이오닉5배터리결함에외장부품오조립의혹까지품질관리도마"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5"
   }
  ],
  "version": 1
